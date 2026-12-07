@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1050" viewBox="0 0 1400 1050" role="img" aria-label="TODO: preliminary prototype 1">
+  <rect width="100%" height="100%" fill="#eae4d8"/>
+  <rect x="28" y="28" width="1344" height="994" fill="none" stroke="#b7ae9c" stroke-width="2" stroke-dasharray="12 9" rx="10"/>
+  <text x="700" y="455" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#1b1814"><tspan x="700" dy="0">TODO: preliminary prototype 1</tspan></text>
+  <text x="700" y="507" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="22" fill="#5f584e"><tspan x="700" dy="0">assets/07-prelim-01.png</tspan></text>
+  <text x="700" y="561" text-anchor="middle" font-family="'Source Sans 3', 'Segoe UI', sans-serif" font-size="18" fill="#5f584e"><tspan x="700" dy="0">Early prints or the 1 ft scale model.</tspan><tspan x="700" dy="26">Save as assets/07-prelim-01.png</tspan></text>
+</svg>
