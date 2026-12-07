@@ -1,0 +1,618 @@
+/* =============================================================================
+   Artemis / SmartFan portfolio — style.css
+   Plain CSS, no build step. Grouped by component so you can find the rule
+   that changes a part of the page.
+
+   Quick map
+   ---------
+   1. Tokens (colors, type, spacing)     search:  ===== 1.
+   2. Reset & base typography            search:  ===== 2.
+   3. Layout shell (header, main, footer)search:  ===== 3.
+   4. Sticky navigation                  search:  ===== 4.
+   5. Hero                               search:  ===== 5.
+   6. Sections (kicker, heading, body)   search:  ===== 6.
+   7. Key-metric callout                 search:  ===== 7.
+   8. Figures, captions, full-width HoQ  search:  ===== 8.
+   9. Embeds (YouTube)                   search:  ===== 9.
+  10. Tables & definition lists          search:  ===== 10.
+  11. Model diagrams (black-box starter) search:  ===== 11.
+  12. TODO placeholders                  search:  ===== 12.
+  13. Lists, links, source chips         search:  ===== 13.
+  14. Responsive                         search:  ===== 14.
+  15. Print                              search:  ===== 15.
+   ============================================================================= */
+
+/* ===== 1. TOKENS ============================================================ */
+:root {
+  --font-serif: "Newsreader", "Source Serif Pro", "Iowan Old Style", Georgia, "Times New Roman", serif;
+  --font-sans: "Source Sans 3", "Source Sans Pro", "IBM Plex Sans", "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  --bg: #f3efe6;
+  --bg-elev: #fffcf6;
+  --ink: #1b1814;
+  --muted: #5f584e;
+  --line: #d6cec2;
+  --accent: #163a43;
+  --accent-2: #2a6a78;
+  --rust: #8c3d1e;
+  --rust-bg: #f4ebe3;
+  --todo-bg: #f3edd4;
+  --todo-ink: #5c4a12;
+  --todo-line: #c9b56a;
+  --ok-ink: #1d4a3a;
+  --ok-bg: #e6efe8;
+
+  --text: 40rem;   /* comfortable reading measure */
+  --wide: 64rem;   /* figures and two-up grids */
+  --full: 76rem;   /* House of Quality, very wide images */
+  --pad: 1.25rem;
+  --header-h: 3.25rem;
+  --radius: 8px;
+}
+
+/* ===== 2. RESET & BASE TYPOGRAPHY ========================================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-h) + 0.75rem);
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+h1, h2, h3, h4, .wordmark {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  color: var(--ink);
+}
+
+h1 { font-size: clamp(2.4rem, 5vw, 3.6rem); margin: 0 0 0.35em; }
+h2 { font-size: clamp(1.7rem, 3vw, 2.15rem); margin: 0 0 0.4em; }
+h3 { font-size: 1.2rem; margin: 0 0 0.5em; }
+h4 { font-size: 1.05rem; margin: 1.25em 0 0.4em; }
+
+p { margin: 0 0 1em; }
+p:last-child { margin-bottom: 0; }
+
+a {
+  color: var(--accent-2);
+  text-underline-offset: 0.15em;
+}
+
+a:hover { color: var(--accent); }
+
+code, .path {
+  font-family: var(--font-mono);
+  font-size: 0.86em;
+  background: rgba(27, 24, 20, 0.06);
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+}
+
+/* ===== 3. LAYOUT SHELL ===================================================== */
+.skip-link {
+  position: absolute;
+  left: 0.75rem;
+  top: -3rem;
+  background: var(--accent);
+  color: #fff;
+  padding: 0.4rem 0.75rem;
+  z-index: 100;
+}
+.skip-link:focus { top: 0.5rem; }
+
+.wrap {
+  width: min(var(--wide), calc(100% - 2 * var(--pad)));
+  margin-inline: auto;
+}
+
+.wrap-text {
+  width: min(var(--text), calc(100% - 2 * var(--pad)));
+  margin-inline: auto;
+}
+
+.wrap-full {
+  width: min(var(--full), calc(100% - 2 * var(--pad)));
+  margin-inline: auto;
+}
+
+main {
+  padding-bottom: 5rem;
+}
+
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding: 2rem var(--pad) 3rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.site-footer .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  justify-content: space-between;
+}
+
+/* ===== 4. STICKY NAVIGATION ================================================ */
+/* The bar stays at the top as you scroll. On a narrow screen the links
+   scroll sideways instead of wrapping, so every section stays one tap away. */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  height: var(--header-h);
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+
+.site-header .bar {
+  height: 100%;
+  width: min(var(--full), calc(100% - 2 * var(--pad)));
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.wordmark {
+  font-size: 1.15rem;
+  color: var(--ink);
+  text-decoration: none;
+  flex: 0 0 auto;
+  letter-spacing: -0.03em;
+}
+
+.wordmark:hover { color: var(--accent-2); }
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.15rem 0.85rem;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  min-width: 0;
+  flex: 1 1 auto;
+  padding: 0.35rem 0;
+}
+
+.site-nav::-webkit-scrollbar { display: none; }
+
+/* Soft fade on the right so it is obvious the nav can be scrolled on a phone. */
+@media (max-width: 900px) {
+  .site-nav {
+    mask-image: linear-gradient(to right, #000 88%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to right, #000 88%, transparent 100%);
+  }
+}
+
+.site-nav a {
+  flex: 0 0 auto;
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-weight: 600;
+  padding: 0.2rem 0;
+  border-bottom: 1px solid transparent;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+  color: var(--ink);
+  border-bottom-color: var(--ink);
+}
+
+/* ===== 5. HERO ============================================================= */
+.hero {
+  padding: 3.5rem 0 3rem;
+}
+
+.hero-kicker {
+  font-size: 0.78rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--accent-2);
+  margin: 0 0 0.85rem;
+}
+
+.hero-lead {
+  font-family: var(--font-serif);
+  font-size: clamp(1.15rem, 2.2vw, 1.4rem);
+  line-height: 1.45;
+  max-width: 38rem;
+  color: var(--ink);
+}
+
+.hero-meta {
+  margin: 1.15rem 0 0;
+  color: var(--muted);
+  font-size: 0.98rem;
+}
+
+.hero figure { margin: 1.75rem 0 0; }
+
+/* ===== 6. SECTIONS ========================================================= */
+.content-section {
+  padding: 3.25rem 0 1.25rem;
+  border-top: 1px solid var(--line);
+}
+
+.section-kicker {
+  display: block;
+  font-size: 0.75rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--accent-2);
+  margin: 0 0 0.45rem;
+}
+
+/* Title + metric sit side by side on a wide screen. */
+.section-head {
+  width: min(var(--wide), calc(100% - 2 * var(--pad)));
+  margin: 0 auto 1.5rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(14rem, 18rem);
+  gap: 1.25rem 2rem;
+  align-items: start;
+}
+
+.section-body {
+  width: min(var(--text), calc(100% - 2 * var(--pad)));
+  margin-inline: auto;
+}
+
+.section-body.wide,
+.figure-row {
+  width: min(var(--wide), calc(100% - 2 * var(--pad)));
+  margin: 1.5rem auto 0;
+}
+
+/* ===== 7. KEY-METRIC CALLOUT =============================================== */
+/* Edit the text of each callout in index.html, inside <aside class="metric">.
+   Add class "metric-todo" when the number is still a suggested placeholder. */
+.metric {
+  background: var(--rust-bg);
+  border-left: 3px solid var(--rust);
+  padding: 0.75rem 0.9rem 0.85rem;
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+
+.metric-label {
+  display: block;
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--rust);
+  margin-bottom: 0.3rem;
+}
+
+.metric p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.metric-todo {
+  background: var(--todo-bg);
+  border-left-color: var(--todo-line);
+}
+
+.metric-todo .metric-label { color: var(--todo-ink); }
+
+/* ===== 8. FIGURES, CAPTIONS, FULL-WIDTH HOQ ================================ */
+/* Every image lives in a <figure>. Change the <img src="assets/..."> path
+   when you drop in a real file. Captions go in <figcaption>. */
+figure {
+  margin: 0;
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+figure img {
+  width: 100%;
+  background: #eae4d8;
+}
+
+figcaption {
+  padding: 0.65rem 0.85rem 0.8rem;
+  font-size: 0.88rem;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+}
+
+.figure-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.figure-grid.three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* House of Quality: wider than the text column, horizontally scrollable
+   if the exported matrix is very wide. Use class "figure-hoq" on that figure. */
+.figure-hoq-wrap {
+  width: min(var(--full), calc(100% - 2 * var(--pad)));
+  margin: 1.5rem auto 0;
+}
+
+/* Default: scale the HoQ export to the full content width so it is visible
+   at a glance. If a very wide matrix is hard to read at that size, add the
+   class "figure-hoq-scroll" to this <figure> to allow horizontal panning
+   at intrinsic width. */
+.figure-hoq {
+  overflow-x: auto;
+}
+
+.figure-hoq img {
+  width: 100%;
+  height: auto;
+  min-width: 100%;
+}
+
+.figure-hoq-scroll img {
+  width: auto;
+  max-width: none;
+}
+
+/* ===== 9. EMBEDS (YOUTUBE) ================================================= */
+/* 16:9 box. Paste a YouTube embed URL into the iframe src and remove the
+   surrounding TODO wrapper, as shown in the prototypes section of index.html. */
+.embed {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  background: #111;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--line);
+}
+
+.embed iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* ===== 10. TABLES & DEFINITION LISTS ======================================= */
+.persona-table,
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.98rem;
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.persona-table th,
+.persona-table td,
+.data-table th,
+.data-table td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.65rem 0.9rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.persona-table th {
+  width: 11.5rem;
+  font-weight: 600;
+  color: var(--muted);
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background: color-mix(in srgb, var(--bg) 70%, var(--bg-elev));
+}
+
+.persona-table tr:last-child th,
+.persona-table tr:last-child td { border-bottom: 0; }
+
+/* ===== 11. MODEL DIAGRAMS (BLACK-BOX STARTER) ============================== */
+/* These are temporary HTML sketches so the Models section is not empty.
+   Replace them with scanned class diagrams when you have the photos. */
+.model-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  width: min(var(--wide), calc(100% - 2 * var(--pad)));
+  margin: 1.25rem auto 0;
+}
+
+.model-card {
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1rem 1rem 1.1rem;
+}
+
+.model-card h3 {
+  margin-top: 0;
+  font-size: 1.05rem;
+}
+
+.blackbox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0.75rem 0;
+  font-size: 0.85rem;
+}
+
+.blackbox .io {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.35rem;
+  width: 100%;
+}
+
+.blackbox .io li {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 0.3rem 0.5rem;
+  line-height: 1.3;
+}
+
+.blackbox .box {
+  background: var(--accent);
+  color: #f7f3ea;
+  font-family: var(--font-serif);
+  text-align: center;
+  padding: 0.95rem 1.1rem;
+  min-width: 10rem;
+  max-width: 16rem;
+  width: 100%;
+  border-radius: 4px;
+  line-height: 1.3;
+}
+
+/* ===== 12. TODO PLACEHOLDERS =============================================== */
+/* Anything still missing uses .todo so it is obvious on the page and easy
+   to search for (find "todo" or class="todo"). Remove the box when filled. */
+.todo {
+  background: var(--todo-bg);
+  border: 1px dashed var(--todo-line);
+  color: var(--todo-ink);
+  border-radius: var(--radius);
+  padding: 0.85rem 1rem;
+  margin: 1rem 0 0;
+  font-size: 0.95rem;
+}
+
+.todo > .todo-tag,
+.tag-todo {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  background: var(--todo-ink);
+  color: #f7f1d4;
+  padding: 0.12rem 0.4rem;
+  border-radius: 3px;
+  margin-right: 0.4rem;
+  vertical-align: 0.08em;
+}
+
+.todo p { margin: 0.35rem 0 0; }
+.todo p:first-of-type { margin-top: 0.45rem; }
+.todo ul { margin: 0.4rem 0 0; padding-left: 1.15rem; }
+
+.filled-note {
+  background: var(--ok-bg);
+  border-left: 3px solid var(--ok-ink);
+  color: var(--ok-ink);
+  padding: 0.55rem 0.8rem;
+  border-radius: 0 var(--radius) var(--radius) 0;
+  font-size: 0.9rem;
+  margin: 0 0 1rem;
+}
+
+/* ===== 13. LISTS, LINKS, SOURCE CHIPS ====================================== */
+.need-list,
+.plain-list {
+  margin: 0 0 1em;
+  padding-left: 1.15rem;
+}
+
+.need-list li,
+.plain-list li { margin: 0.25em 0; }
+
+.source-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.75rem 0 0;
+}
+
+.source-row a {
+  display: inline-block;
+  text-decoration: none;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--accent);
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.2rem 0.7rem;
+}
+
+.source-row a:hover { border-color: var(--accent-2); color: var(--accent-2); }
+
+.subhead {
+  margin-top: 1.75rem;
+}
+
+/* ===== 14. RESPONSIVE ====================================================== */
+@media (max-width: 800px) {
+  .section-head {
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+  }
+
+  .figure-grid,
+  .figure-grid.three,
+  .model-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .persona-table th { width: 8.5rem; }
+}
+
+@media (max-width: 560px) {
+  .hero { padding-top: 2rem; }
+  .persona-table th,
+  .persona-table td { display: block; width: 100%; }
+  .persona-table th { padding-bottom: 0.15rem; border-bottom: 0; }
+}
+
+/* ===== 15. PRINT =========================================================== */
+@media print {
+  .site-header { position: static; backdrop-filter: none; }
+  .site-nav { display: none; }
+  .content-section { break-inside: avoid; }
+  a { color: inherit; }
+  body { background: #fff; }
+}

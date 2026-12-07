@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Artemis — SmartFan Redesign | ME 392M Product Design | Jason</title>
+  <meta name="description" content="Semester portfolio for a tower-fan redesign for indoor endurance athletes. ME 392M Product Design, Fall 2026.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <!--
+    HOW THIS PAGE IS WIRED
+    ----------------------
+    index.html  All visible text, section order, and image paths. Edit content here.
+    style.css   Colors, type, layout, and component look. Grouped with ===== comments.
+    assets/     Every figure. Naming convention: NN-short-name.ext
+                (01 is mission — no required image; 02-needfinding-survey.png, 05-hoq.png, …)
+
+    Each required assignment section has:
+      - a comment banner:  ===== SECTION N: TITLE =====
+      - a matching id used by the sticky nav (href="#mission", etc.)
+      - a Key metric callout (<aside class="metric"> or class="metric metric-todo")
+
+    To swap in a figure: export or save the file into assets/ under the name in the
+    <img src="..."> (or change that src), then delete the nearby <div class="todo">.
+    Preview: open this file in a browser. No build step. See README.md.
+  -->
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== STICKY NAV ==================================================== -->
+  <!-- Add, rename, or reorder links here to match sections below. -->
+  <header class="site-header">
+    <div class="bar">
+      <a class="wordmark" href="#top">Artemis</a>
+      <nav class="site-nav" aria-label="Portfolio sections">
+        <a href="#mission">Mission</a>
+        <a href="#needfinding">Needfinding</a>
+        <a href="#persona">Persona</a>
+        <a href="#models">Models</a>
+        <a href="#hoq">HoQ</a>
+        <a href="#ideation">Ideation</a>
+        <a href="#prelim">Prelim</a>
+        <a href="#feedback">Feedback</a>
+        <a href="#selection">Selection</a>
+        <a href="#prototypes">Prototypes</a>
+        <a href="#beta">Beta</a>
+        <a href="#future">Future</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== HERO ======================================================== -->
+    <!-- Product title, course line, and the main photo of the works-like unit. -->
+    <div class="hero">
+      <div class="wrap-text">
+        <p class="hero-kicker">ME 392M Product Design &nbsp;·&nbsp; Fall 2026</p>
+        <h1>Artemis</h1>
+        <p class="hero-lead">A wall-outlet tower fan redesigned so indoor endurance athletes can finish a planned trainer or treadmill session without stopping to chase the heat.</p>
+        <p class="hero-meta">
+          Jason <!-- TODO: add last name if you want it on the page -->
+          &nbsp;·&nbsp; The University of Texas at Austin
+          &nbsp;·&nbsp; SmartFan redesign
+        </p>
+      </div>
+      <figure class="wrap">
+        <!-- When you have the hero photo, save it as assets/00-hero.png (or .jpg)
+             and change the src below. -->
+        <img src="assets/00-hero.placeholder.svg" alt="TODO: hero photograph of the Artemis works-like prototype">
+        <figcaption>TODO: photograph the finished (or as-built) works-like unit in a clean three-quarter view. Save as <span class="path">assets/00-hero.png</span> (or .jpg) and update the <code>src</code> on this image. A short caption can name the scale (~1 ft) and the main modules: PWM fan, heater path, TFT, joystick, and encoder.</figcaption>
+      </figure>
+    </div>
+
+    <!-- ===== SECTION 1: MISSION STATEMENT ================================ -->
+    <!-- Edit the mission paragraph in this section. Optional sleep/wake
+         sentence is in the TODO box — add it only if you want that in scope. -->
+    <section class="content-section" id="mission">
+      <header class="section-head">
+        <div>
+          <span class="section-kicker">01</span>
+          <h2>Mission statement</h2>
+        </div>
+        <aside class="metric">
+          <span class="metric-label">Key metric</span>
+          <p>Keep planned indoor sessions on track — cooling that follows effort, with no mid-session hands-on aiming or speed changes.</p>
+        </aside>
+      </header>
+      <div class="section-body">
+        <p>The SmartFan redesign is for high-volume indoor endurance athletes like Alex: college and early-career triathletes who train on a personal bike trainer (or treadmill) in tight home spaces, often around roommates, and already use heart-rate monitoring. Heat from sun through a window, a garage, or body heat trapped in a small room can force an early stop, a pace or power drop, or a shortened cooldown, and today’s portable or room fans are usually set once before the session, easy to forget, and awkward to adjust once the workout has started.</p>
+        <p>The redesign aims to deliver directed, outdoor-like airflow that can automatically follow effort — for example a Bluetooth heart-rate stream from a watch or chest strap the athlete already wears — without a mandatory app or an extra wearable, and without mid-session hands-on aiming or speed changes. It should stay quiet enough for music, TV, or headphones, fit the existing training footprint with little added cleanup, and set up quickly as a wall-outlet tower rather than a worn cooling device. The job is to keep planned sessions on track, not just to make the room colder.</p>
+        <div class="todo">
+          <span class="todo-tag">Optional</span>
+          Sleep / wake / sunrise-light use showed up later in the prototype punch list, not in the Assignment II research. Add one sentence here only if you want the page to cover that expanded product concept.
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION 2: CUSTOMER NEEDFINDING ============================= -->
+    <!-- Methods and findings are pre-filled from Assignment II. Do not invent
+         survey percentages. Drop charts into the two figures below. -->
+    <section class="content-section" id="needfinding">
+      <header class="section-head">
+        <div>
+          <span class="section-kicker">02</span>
+          <h2>Customer needfinding</h2>
+        </div>
+        <aside class="metric">
+          <span class="metric-label">Key metric</span>
+          <p>5 stakeholder interviews and a survey of 14 responses, synthesized into a 22-need weighted list.</p>
+        </aside>
+      </header>
+      <div class="section-body">
+        <p>Needfinding combined Green’s contextual needs analysis, five stakeholder interviews, and a survey. Sessions are typically 45–75+ minutes on a home bike trainer or treadmill; athletes already read heat through rising heart rate, breathing, sweat, and an effort drop; and current cooling is mostly set-and-forget, with mid-session adjustment strongly disliked.</p>
+
+        <h3 class="subhead">Interviews and context</h3>
+        <p>The five interview settings, later collapsed into a combined context scenario, were:</p>
+        <ul class="plain-list">
+          <li>Home treadmill by a window</li>
+          <li>Garage bike trainer</li>
+          <li>Cramped-room bike trainer</li>
+          <li>Living-room bike facing a TV</li>
+          <li>Home bike and treadmill</li>
+        </ul>
+        <p>The interviews repeatedly surfaced mid-session fan adjustment as friction, cramped or shared rooms as a hard constraint, noise conflict with music or TV, and a preference for set-and-forget or automatic cooling. One interviewee also valued controlled heat as training stress and did not cut quality work for it; that tension lives in the combined scenario, not in the primary persona.</p>
+
+        <h3 class="subhead">Survey</h3>
+        <p>The official Assignment II Survey tab records that 14 responses were obtained. Question-by-question charts were not filled on that tab, so they are reserved as figures below rather than invented here.</p>
+
+        <h3 class="subhead">Highest-weight customer needs</h3>
+        <p>The Final Customer Needs List carries 22 weighted needs. The weight-5 needs — the ones the redesign is most accountable to — are:</p>
+        <ul class="need-list">
+          <li>Sufficient airflow to manage heat, heart rate, and sweat</li>
+          <li>Reduced perceived effort</li>
+          <li>Works with any common Bluetooth Low Energy heart-rate device</li>
+          <li>No mandatory app or extra wearable</li>
+          <li>No mid-session stop, and no hands needed to adjust</li>
+          <li>Quick setup</li>
+          <li>Low adoption friction</li>
+          <li>Fits the existing training footprint</li>
+        </ul>
+        <p>Paste or screenshot the full 22-need list into the figure slot if you want every CN visible on this page, not only in the linked document.</p>
+
+        <div class="source-row">
+          <a href="https://docs.google.com/document/d/14DMTjWmcEd0ZHgrtwp-Fj-z0zdS4o1g9eIA6cBOzwkM/edit" rel="noopener">Final Customer Needs List</a>
+          <a href="https://docs.google.com/spreadsheets/d/1Orbsd52_qdlp3J3ArT4lkssIhHbHHjp5qDXkVM9A9i8/edit" rel="noopener">Assignment II workbook</a>
+          <a href="https://docs.google.com/spreadsheets/d/1A0cFllqrjMhO0USKNerrx8sN3f1niil0mACiZGetxOk/edit" rel="noopener">VoC complete</a>
+          <a href="https://docs.google.com/spreadsheets/d/1At53fKa15fTT-HfLSmdfaN5sA-bAFdnQcX33WLkvyHQ/edit" rel="noopener">HR Fan CNA workbook</a>
+        </div>
+        <div class="todo">
+          <span class="todo-tag">Links</span>
+          Before you submit the URL, set each Drive file to “anyone with the link can view,” or export a PNG/PDF and embed the export instead. Do not use the “Customer Needs Statements” doc — that file is for a different project (the multimeter).
+        </div>
+      </div>
+
+      <div class="figure-row figure-grid">
+        <figure>
+          <img src="assets/02-needfinding-survey.placeholder.svg" alt="TODO: survey result charts">
+          <figcaption>TODO: survey charts or a Qualtrics / Canvas Assignment II export. Save as <span class="path">assets/02-needfinding-survey.png</span>. Only n = 14 is documented; do not invent further statistics.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/02-needfinding-needs.placeholder.svg" alt="TODO: full weighted customer-needs list">
+          <figcaption>TODO: screenshot or typographic export of the full 22-need weighted list (and, if you want it here, the combined context scenario). Save as <span class="path">assets/02-needfinding-needs.png</span>.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== SECTION 3: PERSONA ========================================== -->
+    <!-- Official Assignment II persona (Alex). Do not rebuild unless asked.
+         Optional headshot or training-setup photo in the figure. -->
+    <section class="content-section" id="persona">
+      <header class="section-head">
+        <div>
+          <span class="section-kicker">03</span>
+          <h2>Persona</h2>
+        </div>
+        <aside class="metric">
+          <span class="metric-label">Key metric</span>
+          <p>One primary composite persona, Alex, grounded in the five interviews and the combined context scenario.</p>
+        </aside>
+      </header>
+      <div class="section-body">
+        <h3>Alex — Indoor endurance athlete</h3>
+        <p>Composite persona from the official Assignment II workbook.</p>
+      </div>
+      <div class="figure-row figure-grid">
+        <table class="persona-table">
+          <tbody>
+            <tr><th scope="row">Name</th><td>Alex</td></tr>
+            <tr><th scope="row">Gender</th><td>Male</td></tr>
+            <tr><th scope="row">Age</th><td>College student – early-career</td></tr>
+            <tr><th scope="row">Occupation</th><td>Student or early career; trains around schedule</td></tr>
+            <tr><th scope="row">Lifestyle</th><td>High-volume endurance triathlete. Owns a personal indoor bike setup. Uses heart-rate monitoring. Trains indoors for convenience, traffic / daylight patterns / safety, and precise control over sessions. Trains in a tight, cramped space with multiple roommates.</td></tr>
+            <tr><th scope="row">Motivations</th><td>Complete quality sessions without interruption; manage heat so effort stays on plan.</td></tr>
+            <tr><th scope="row">Goals</th><td>Hit planned session goals; stay consistent; avoid cutting sessions or cooldowns solely due to heat.</td></tr>
+            <tr><th scope="row">Frustrations</th><td>Stopping mid-session to adjust the fan; frustrated with the overall ability of the current cooling system. Limited space that rejects extra hardware; frustrated with cleanup from added gear.</td></tr>
+            <tr><th scope="row">Needs / wants</th><td>Automatic or hands-free cooling response tied to perceived heat; a solution that fits the existing footprint without obstructing view or creating clutter; quiet enough to coexist with music or TV; wall-outlet tower form; minimal setup time.</td></tr>
+            <tr><th scope="row">Scenario of use</th><td>Mid-hard effort on a bike trainer at home. Heart rate rising, intensely sweating. The fan (if present) is already on but not powerful enough, or forgotten altogether. The athlete does not want to stop or add something in the way.</td></tr>
+          </tbody>
+        </table>
+        <figure>
+          <img src="assets/03-persona.placeholder.svg" alt="TODO: persona visual or training-setup photo">
+          <figcaption>TODO: a simple visual — a sketched headshot or a photo of a typical indoor trainer setup is enough. Save as <span class="path">assets/03-persona.png</span>.</figcaption>
+        </figure>
+      </div>
+      <div class="section-body">
+        <p>Alex is a composite grounded in the five stakeholder interviews listed above, plus the combined context scenario in the same Assignment II workbook. An earlier working draft left gender unspecified and described bike-and/or-treadmill use; the official jcs6999 persona on this page is the one used for the rest of the redesign.</p>
+        <div class="source-row">
+          <a href="https://docs.google.com/spreadsheets/d/1Orbsd52_qdlp3J3ArT4lkssIhHbHHjp5qDXkVM9A9i8/edit#gid=403932765" rel="noopener">Workbook tab 4) Persona</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION 4: BLACK BOX AND FUNCTIONAL MODEL =================== -->
+    <!-- Starter HTML diagrams are a stopgap. Replace with scanned Oct 8
+         before models and drawn after models (assets/04-*.png). -->
+    <section class="content-section" id="models">
+      <header class="section-head">
+        <div>
+          <span class="section-kicker">04</span>
+          <h2>Black box and functional model</h2>
+        </div>
+        <aside class="metric metric-todo">
+          <span class="metric-label">Key metric <span class="tag-todo">TODO</span></span>
+          <p>Suggested: a complete before/after pair — two black boxes and two functional models — with a one-line caption on what changed (automatic response to effort, plus any added sleep/wake or heating path).</p>
+        </aside>
+      </header>
+      <div class="section-body">
+        <p>The original tower is shown first as a black box and as a function decomposition, then the redesign. Kickoff notes framed the starting box as inputs of energy, user command, and air, and outputs of cooled air to the user plus feedback. The after model adds an optional Bluetooth heart-rate stream, PWM-controlled airflow, on-unit override (joystick, encoder, TFT), and the later heater / light / alarm path if you include those functions in scope.</p>
+        <p>The HTML sketches below are a starter so this section is not blank. They are not a substitute for the class diagrams. Swap them for your scanned before models (Oct 8) and the after pair from the 10.27 submission or a fresh drawing.</p>
+      </div>
+
+      <div class="model-grid">
+        <div class="model-card">
+          <h3>Before — black box <em>(starter)</em></h3>
+          <div class="blackbox">
+            <ul class="io">
+              <li>Electrical energy</li>
+              <li>User command (speed / aim)</li>
+              <li>Room air</li>
+            </ul>
+            <div class="box">Existing portable or room fan</div>
+            <ul class="io">
+              <li>Directed airflow</li>
+              <li>Noise and perceived cooling as feedback</li>
+            </ul>
+          </div>
+        </div>
+        <div class="model-card">
+          <h3>After — black box <em>(starter)</em></h3>
+          <div class="blackbox">
+            <ul class="io">
+              <li>Electrical energy</li>
+              <li>User command (joystick / encoder / TFT)</li>
+              <li>Room air</li>
+              <li>Optional BLE heart-rate stream</li>
+            </ul>
+            <div class="box">Artemis SmartFan</div>
+            <ul class="io">
+              <li>PWM-directed airflow</li>
+              <li>Planned heat / light / alarm</li>
+              <li>Visual and audible feedback</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="figure-row figure-grid">
+        <figure>
+          <img src="assets/04-blackbox-before.placeholder.svg" alt="TODO: before black-box diagram">
+          <figcaption>TODO: scanned before black box. <span class="path">assets/04-blackbox-before.png</span></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/04-blackbox-after.placeholder.svg" alt="TODO: after black-box diagram">
+          <figcaption>TODO: after black box. <span class="path">assets/04-blackbox-after.png</span></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/04-functional-before.placeholder.svg" alt="TODO: before functional model">
+          <figcaption>TODO: before functional model. <span class="path">assets/04-functional-before.png</span></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/04-functional-after.placeholder.svg" alt="TODO: after functional model">
+          <figcaption>TODO: after functional model. <span class="path">assets/04-functional-after.png</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== SECTION 5: HOUSE OF QUALITY ================================= -->
+    <!-- The HoQ figure is full-width (class figure-hoq) so a 20×25 matrix
+         stays readable. Export a zoomable PNG of the whole house. -->
+    <section class="content-section" id="hoq">
+      <header class="section-head">
+        <div>
+          <span class="section-kicker">05</span>
+          <h2>House of Quality</h2>
+        </div>
+        <aside class="metric">
+          <span class="metric-label">Key metric</span>
+          <p>First-pass house: 20 VoC-style customer statements × 25 engineering requirements (9/3/1 matrix, including the roof / conflicts). Final needs list has 22 weighted CNs — confirm the submitted house used 20+ on both sides.</p>
+        </aside>
+      </header>
+      <div class="section-body">
+        <p>The House of Quality translates the customer-need list into measurable engineering requirements and shows which specs matter most for concept selection. The best Drive file on hand is the SmartFan HoQ First Pass: 20 VoC-style statements, 25 engineering requirements, a first-pass 9/3/1 relationship matrix, and a conflicts / roof. Tab 8 of the official Assignment II workbook started ER headers but is not a finished house.</p>
+        <div class="todo">
+          <span class="todo-tag">TODO</span>
+          If a later Canvas HoQ superseded the First Pass, export that file instead and caption the top five technical-importance characteristics from it. Suggested metric to write on the callout once you have the file: the top-5 ERs by technical importance, each with a target value and units (for example outlet velocity, dBA at 1 m, setup time, footprint, BLE compatibility).
+        </div>
+        <div class="source-row">
+          <a href="https://docs.google.com/spreadsheets/d/1WA-wWZUNxIZjrpyU8m8mLFhoeJtmNxlfnuKK07nND7k/edit" rel="noopener">HoQ First Pass</a>
+          <a href="https://docs.google.com/document/d/14DMTjWmcEd0ZHgrtwp-Fj-z0zdS4o1g9eIA6cBOzwkM/edit" rel="noopener">Final needs (CN side)</a>
+        </div>
+      </div>
+      <div class="figure-hoq-wrap">
+        <figure class="figure-hoq">
+          <img src="assets/05-hoq.placeholder.svg" alt="TODO: full House of Quality matrix">
+          <figcaption>TODO: export a wide, zoomable PNG of the full HoQ matrix so the CN–ER relationships are actually legible on this page (a live spreadsheet embed is optional, but an image is safer for graders). Save as <span class="path">assets/05-hoq.png</span>. This figure is styled to allow horizontal scrolling if the export is very wide.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== SECTION 6: IDEA GENERATION ================================== -->
+    <!-- Four method slots match the class sequence. Link to the Idea Bank. -->
+    <section class="content-section" id="ideation">
+      <header class="section-head">
+        <div>
+          <span class="section-kicker">06</span>
+          <h2>Idea generation</h2>
+        </div>
+        <aside class="metric metric-todo">
+          <span class="metric-label">Key metric <span class="tag-todo">TODO</span></span>
+          <p>Suggested: count of distinct concepts in the Idea Bank, plus the four required methods shown (mind map, 6-3-5 or C-Sketch, TRIZ on HoQ conflicts, and five detailed redesign sketches).</p>
+        </aside>
+      </header>
+      <div class="section-body">
+        <p>Ideas were generated with the class methods — a mind map, a collaborative 6-3-5 or C-Sketch, TRIZ applied to HoQ conflicts, and five detailed redesign sketches — and then captured in the Concept Gen Idea Bank. The photos themselves were not in Drive at the time this page was built; they should come from the Canvas 10.27 concept-generation submission or from phone photos of the session.</p>
+        <div class="source-row">
+          <a href="https://www.notion.so/4094094090b68101b30dd0606e6219fa" rel="noopener">Concept Gen Idea Bank</a>
+        </div>
+      </div>
+      <div class="figure-row figure-grid">
+        <figure>
+          <img src="assets/06-ideation-mindmap.placeholder.svg" alt="TODO: mind map">
+          <figcaption>TODO: mind map. <span class="path">assets/06-ideation-mindmap.png</span></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/06-ideation-635.placeholder.svg" alt="TODO: 6-3-5 or C-Sketch sheets">
+          <figcaption>TODO: 6-3-5 or C-Sketch. <span class="path">assets/06-ideation-635.png</span></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/06-ideation-triz.placeholder.svg" alt="TODO: TRIZ on HoQ conflicts">
+          <figcaption>TODO: TRIZ on HoQ conflicts. <span class="path">assets/06-ideation-triz.png</span></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/06-ideation-sketches.placeholder.svg" alt="TODO: five detailed redesign sketches">
+          <figcaption>TODO: the five detailed redesign sketches (one composite or a contact sheet). <span class="path">assets/06-ideation-sketches.png</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== SECTION 7: PRELIMINARY PROTOTYPING ========================== -->
+    <!-- 11/17 first prototype / breadboard MVP. Need at least three figures. -->
+    <section class="content-section" id="prelim">
+      <header class="section-head">
+        <div>
+          <span class="section-kicker">07</span>
+          <h2>Preliminary prototyping</h2>
+        </div>
+        <aside class="metric metric-todo">
+          <span class="metric-label">Key metric <span class="tag-todo">TODO</span></span>
+          <p>Suggested: what the 11/17 MVP proved in one number (for example “motor spun on 12 V at the 1 ft scale”) and one sentence on what changed before the final works-like unit.</p>
+        </aside>
+      </header>
+      <div class="section-body">
+        <p>The 11/17 first prototype was a proof of direction, not the final unit: early prints, a 1 ft scale model, and a perfboard 12 V motor spin-up. Caption each figure with what that artifact proved — packaging, airflow path, or drive electronics — and what later changed in the works-like build (housing integration, PWM control, TFT / joystick / encoder, heater path, firmware v2).</p>
+        <div class="todo">
+          <span class="todo-tag">TODO</span>
+          Pull at least three figures from phone photos, Drive, or the 11/17 Canvas PDF. Crop and brighten if needed. Write one caption line per photo so a grader can tell the preliminary unit from the final one.
+        </div>
+      </div>
+      <div class="figure-row figure-grid three">
+        <figure>
+          <img src="assets/07-prelim-01.placeholder.svg" alt="TODO: preliminary prototype photo 1">
+          <figcaption>TODO: early prints or 1 ft scale model. <span class="path">assets/07-prelim-01.png</span></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/07-prelim-02.placeholder.svg" alt="TODO: preliminary prototype photo 2">
+          <figcaption>TODO: perfboard power stage / 12 V motor spin-up. <span class="path">assets/07-prelim-02.png</span></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/07-prelim-03.placeholder.svg" alt="TODO: preliminary prototype photo 3">
+          <figcaption>TODO: a third view, or a spread from the 11/17 PDF. <span class="path">assets/07-prelim-03.png</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== SECTION 8: USER FEEDBACK ==================================== -->
+    <!-- No formal writeup was found. Fill 4–6 real bullets; do not invent quotes. -->
+    <section class="content-section" id="feedback">
+      <header class="section-head">
+        <div>
+          <span class="section-kicker">08</span>
+          <h2>User feedback on the prototype</h2>
+        </div>
+        <aside class="metric metric-todo">
+          <span class="metric-label">Key metric <span class="tag-todo">TODO</span></span>
+          <p>Suggested: number of testers (class demo on 12/1, bike-trainer trial, overnight trial if it happened) and one design change you would make because of what they said or did.</p>
+        </aside>
+      </header>
+      <div class="section-body">
+        <p>This section still needs a short writeup from real testers. Likely sources are the 12/1 class demo, the bike-trainer trial, the overnight trial if it ran, and any informal testers you are willing to name. Write 4–6 bullets: who tried it, what they said or did, and at least one change you would make.</p>
+        <div class="todo">
+          <span class="todo-tag">TODO</span>
+          Replace this box with bullets. Do not invent quotes. If a tester should stay unnamed on a public page, use a role label (classmate, roommate, training partner) instead of a real name.
+          <ul>
+            <li>[Name or role], [setting, e.g. 12/1 class demo]: [what they said or did].</li>
+            <li>[Bike-trainer trial]: [observation].</li>
+            <li>[Overnight trial, if completed]: wake experience, noise, LED behavior.</li>
+            <li>Change I would make: [one concrete revision].</li>
+          </ul>
+        </div>
+      </div>
+      <div class="figure-row">
+        <figure>
+          <img src="assets/08-feedback.placeholder.svg" alt="TODO: photo or notes from a user trial or class demo">
+          <figcaption>TODO: a photo from the demo or a trial, or a clean scan of feedback notes. <span class="path">assets/08-feedback.png</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== SECTION 9: CONCEPT SELECTION ================================ -->
+    <!-- Outcome is known (11/16 lock-in). The Pugh chart file itself is missing. -->
+    <section class="content-section" id="selection">
+      <header class="section-head">
+        <div>
+          <span class="section-kicker">09</span>
+          <h2>Concept selection</h2>
+        </div>
+        <aside class="metric">
+          <span class="metric-label">Key metric</span>
+          <p>Direction locked 11/16: a 775-class motor, a 3D-printed crossflow impeller, and no oscillation. TODO: add the Pugh datum, the HoQ-derived criteria, and the runner-up scores once the chart is in the figure.</p>
+        </aside>
+      </header>
+      <div class="section-body">
+        <p>Concept selection used a Pugh chart (or a decision matrix) scored against HoQ-derived criteria. The direction that locked on 11/16 was a 775-class motor and a 3D-printed crossflow impeller, with no oscillation. That choice is the works-like architecture carried through the rest of the semester.</p>
+        <div class="todo">
+          <span class="todo-tag">TODO</span>
+          Drop in the chart from the Canvas 10.27 / Pugh submission or from 11/12 photos. In the caption, name the datum concept and the top HoQ criteria used as rows. If you also have a later decision matrix, use that and say so.
+        </div>
+      </div>
+      <div class="figure-row">
+        <figure>
+          <img src="assets/09-pugh.placeholder.svg" alt="TODO: Pugh chart or decision matrix">
+          <figcaption>TODO: Pugh chart or decision matrix. Save as <span class="path">assets/09-pugh.png</span>. Caption the datum, the winning concept, and the criteria.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== SECTION 10: FINAL PROTOTYPES ================================ -->
+    <!-- Two labeled artifacts are required: works-like and looks-like.
+         Do not use one messy bench shot for both. Optional YouTube embed. -->
+    <section class="content-section" id="prototypes">
+      <header class="section-head">
+        <div>
+          <span class="section-kicker">10</span>
+          <h2>Final prototypes</h2>
+        </div>
+        <aside class="metric metric-todo">
+          <span class="metric-label">Key metric <span class="tag-todo">TODO</span></span>
+          <p>Suggested: one performance number on the works-like unit (anemometer average velocity × outlet area at a stated PWM setting, or dBA at 1 m). If the fan does not run in time, use the bench results you already have and point to Future work.</p>
+        </aside>
+      </header>
+      <div class="section-body">
+        <h3>Works-like</h3>
+        <p>The functional unit is a roughly 1 ft, mostly 3D-printed tower: a 775-class motor, a printed crossflow impeller, split power and control electronics, and a planned heater / light / alarm path. The current control and power stack is built around PWM fan control, a TFT display, a joystick, an encoder, and firmware v2. Photograph housing integration and the UI clearly, and only claim a running demo if you actually filmed it.</p>
+        <h3 class="subhead">Looks-like</h3>
+        <p>A distinct industrial-design model was not found in the source files. Use the cleanest housing photos plus CAD renders or exploded views, clearly labeled as looks-like, and add one sentence on intended finish, proportions, and interface. Do not reuse one messy bench shot for both artifacts.</p>
+      </div>
+      <div class="figure-row figure-grid">
+        <figure>
+          <img src="assets/10-works-like-01.placeholder.svg" alt="TODO: works-like prototype photo 1">
+          <figcaption>TODO: works-like, three-quarter or front. <span class="path">assets/10-works-like-01.png</span></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/10-works-like-02.placeholder.svg" alt="TODO: works-like prototype photo 2">
+          <figcaption>TODO: works-like, UI or internals (TFT, joystick, encoder, or electronics). <span class="path">assets/10-works-like-02.png</span></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/10-looks-like-01.placeholder.svg" alt="TODO: looks-like model or CAD render 1">
+          <figcaption>TODO: looks-like — clean housing photo or industrial-design render. <span class="path">assets/10-looks-like-01.png</span></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/10-looks-like-02.placeholder.svg" alt="TODO: looks-like model or CAD render 2">
+          <figcaption>TODO: looks-like — a second view (interface, proportions, or intended finish). <span class="path">assets/10-looks-like-02.png</span></figcaption>
+        </figure>
+      </div>
+
+      <div class="section-body">
+        <h3 class="subhead">Optional demo video</h3>
+        <p>If the unit powers up, film a short demo (airflow, UI, and an anemometer reading if you have one) and paste the YouTube ID into the iframe below. If it does not power up in a short window, skip the video, keep the stills, and put next steps in Future work.</p>
+        <!-- To publish a video:
+             1. Upload to YouTube (unlisted is fine).
+             2. Replace VIDEO_ID in the iframe src.
+             3. Delete the .todo box and uncomment the .embed block. -->
+        <div class="todo">
+          <span class="todo-tag">TODO</span>
+          Optional YouTube embed. Uncomment the <code>.embed</code> block in this section of <span class="path">index.html</span> and set <code>src="https://www.youtube.com/embed/VIDEO_ID"</code>.
+        </div>
+        <!--
+        <div class="embed">
+          <iframe
+            src="https://www.youtube.com/embed/VIDEO_ID"
+            title="Artemis works-like demo"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen></iframe>
+        </div>
+        -->
+      </div>
+    </section>
+
+    <!-- ===== SECTION 11: BETA PROTOTYPE PLANS (CAD) ====================== -->
+    <!-- This is a plan for the next unit, not a finished beta. 3–6 views. -->
+    <section class="content-section" id="beta">
+      <header class="section-head">
+        <div>
+          <span class="section-kicker">11</span>
+          <h2>Plans for a beta prototype</h2>
+        </div>
+        <aside class="metric metric-todo">
+          <span class="metric-label">Key metric <span class="tag-todo">TODO</span></span>
+          <p>Suggested: 3–6 CAD or schematic views (assembly, exploded or section, boards) plus a half-page on what changes from the semester artifact.</p>
+        </aside>
+      </header>
+      <div class="section-body">
+        <p>This section is the plan for the next unit, not a claim that a beta already exists. The intended architecture is split JLCPCB boards (a bottom power board with the heater safety chain; a top control board with a socketed ESP32-S3), a finished housing with segment joins and heat-set inserts, a heater bracket with no plastic contact (aluminum or ceramic standoffs; PETG or ASA near the heater), ballast / tip-over in the base, and motor isolation for noise. The current perfboard can stay documented as the semester artifact if the PCBs slip to beta work.</p>
+        <p>Export screenshots from SolidWorks and KiCad — assembly, an exploded or section view, and both board layouts — even if the files only live on a local disk. A short caption should say what each view is deciding for the next unit.</p>
+      </div>
+      <div class="figure-row figure-grid three">
+        <figure>
+          <img src="assets/11-cad-assembly.placeholder.svg" alt="TODO: CAD assembly view">
+          <figcaption>TODO: assembly. <span class="path">assets/11-cad-assembly.png</span></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/11-cad-exploded.placeholder.svg" alt="TODO: exploded or section view">
+          <figcaption>TODO: exploded or section view. <span class="path">assets/11-cad-exploded.png</span></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/11-cad-boards.placeholder.svg" alt="TODO: board schematics or layouts">
+          <figcaption>TODO: power and control board schematic or layout. <span class="path">assets/11-cad-boards.png</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== SECTION 12: FUTURE WORK ===================================== -->
+    <!-- Pre-filled punch list from the draft. Update after firmware bring-up. -->
+    <section class="content-section" id="future">
+      <header class="section-head">
+        <div>
+          <span class="section-kicker">12</span>
+          <h2>Future work</h2>
+        </div>
+        <aside class="metric metric-todo">
+          <span class="metric-label">Key metric <span class="tag-todo">TODO</span></span>
+          <p>Suggested: a short punch list with owners and a date, plus the first performance test you will actually run (anemometer grid, dBA at 1 m, or an HR-versus-fan-speed trainer session).</p>
+        </aside>
+      </header>
+      <div class="section-body">
+        <p>This semester produced a works-like, roughly 1 ft, mostly 3D-printed tower (775-class motor, printed crossflow impeller, split power/control electronics, and a planned heater / light / alarm path). The next revision should close the functions that are still open, then test them the way the original needs require. These leftovers are distinct from the beta-plan section, which shows CAD and the next unit’s intended architecture.</p>
+
+        <h3 class="subhead">Finish and lock the current prototype</h3>
+        <ul class="plain-list">
+          <li>Complete firmware bring-up and a module-by-module check (pins first): joystick, TFT, motor + encoder, heater, LEDs, speaker, then a reliable demo / mode state machine (off, workout, sleep, wake, as planned).</li>
+          <li>Finish LED wiring and the sunrise / status lighting path, plus the DFPlayer alarm if it is still in scope.</li>
+          <li>Run the overnight sleep trial (first overnight plans called for the heater off) and write down wake experience, noise, and LED behavior.</li>
+          <li>Confirm the heater safety chain in hardware and firmware: heater only while the fan is spinning (tach or current sense), duty cap, outlet NTC thermistor, 72 °C thermal fuse and tip-over switch in series, and a failsafe if the thermistor is missing or open. Confirm whether a firmware watchdog is implemented or still planned.</li>
+        </ul>
+
+        <h3 class="subhead">Measure what the redesign claims to do</h3>
+        <ul class="plain-list">
+          <li>Performance testing that was planned but not written up: anemometer grid at each speed (average velocity × outlet area), phone dB at 1 m, the same measurements on a cheap commercial tower fan, yarn-tuft or smoke flow video, and heater outlet-temperature rise.</li>
+          <li>A bike-trainer or treadmill session with heart-rate-versus-fan-speed data, so the automatic-cooling claim can be shown rather than only described.</li>
+        </ul>
+
+        <h3 class="subhead">Move from works-like toward a beta unit</h3>
+        <ul class="plain-list">
+          <li>A cleaner looks-like / industrial-design finish (the current housing can stand in only if it is photographed and labeled honestly).</li>
+          <li>Swap the perfboard power/control stages for the JLCPCB split boards, or formally lock the perfboard as the semester artifact and treat the PCBs as beta work.</li>
+          <li>Housing and CAD refinements already on the parts list: segment joins and heat-set inserts, heater bracket with no plastic contact, ballast / tip-over in the base, and motor isolation for noise.</li>
+          <li>Optional later: a custom app (the MVP plan was nRF Connect or a Blynk-style app) and full-size or beta CAD.</li>
+        </ul>
+        <div class="todo">
+          <span class="todo-tag">TODO</span>
+          Update this punch list after tonight’s firmware session: overnight-trial results if they happened, watchdog / NTC-open failsafe status, and any other beta scope you want named. If the fan does not run for the slideshow, put the exact next hardware steps here.
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ======================================================== -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Jason &nbsp;·&nbsp; ME 392M Product Design &nbsp;·&nbsp; The University of Texas at Austin &nbsp;·&nbsp; Fall 2026</p>
+      <p>Public course portfolio. The Canvas submission is a URL to this page.</p>
+    </div>
+  </footer>
+</body>
+</html>
