@@ -339,6 +339,11 @@ figure {
   overflow: hidden;
 }
 
+figure-hero {
+  width: auto;
+  height: auto;
+}
+
 figure img {
   width: 100%;
   background: #eae4d8;
@@ -615,4 +620,333 @@ figcaption {
   .content-section { break-inside: avoid; }
   a { color: inherit; }
   body { background: #fff; }
+}
+
+/* ===== HERO TAGLINE + MODE CHIPS ===== */
+.hero-tagline { font-family: var(--font-serif); font-style: italic; font-size: 1.25rem; color: var(--accent); margin: 0.25rem 0 0.75rem; }
+.hero-chips { list-style: none; padding: 0; margin: 0.75rem 0 1rem; display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.hero-chips li { font-family: var(--font-sans); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; padding: 0.25rem 0.75rem; border: 1px solid var(--line); border-radius: 999px; background: var(--bg-elev); color: var(--accent); }
+.hero-chips li:last-child { color: var(--rust); border-color: var(--rust); background: var(--rust-bg); }
+
+/* ===== MISSION TABLE + PIVOT NOTE ===== */
+.mission-table th { width: 30%; text-align: left; vertical-align: top; }
+.pivot-note { margin: 1.5rem 0 0; padding: 1rem 1.25rem; border-left: 4px solid var(--rust); background: var(--rust-bg); border-radius: var(--radius); }
+.pivot-tag { display: inline-block; font-family: var(--font-sans); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--rust); margin-bottom: 0.35rem; }
+.pivot-note p { margin: 0; }
+
+.mission-callout { margin: 0 0 1.5rem; padding: 1.1rem 1.35rem; border-left: 4px solid var(--accent); background: var(--bg-elev); border-radius: var(--radius); box-shadow: 0 1px 0 var(--line); }
+.mission-callout-tag { display: inline-block; font-family: var(--font-sans); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.35rem; }
+.mission-callout p { margin: 0; font-family: var(--font-serif); font-size: 1.2rem; line-height: 1.45; }
+
+/* ===== 02 NEEDFINDING: INTERVIEW PULL QUOTES ===== */
+.quote-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.quote-callout {
+  margin: 0;
+  padding: 1rem 1.2rem 1.05rem;
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius);
+}
+
+.quote-callout p {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.15rem;
+  line-height: 1.45;
+  color: var(--ink);
+}
+
+.quote-callout footer {
+  margin-top: 0.6rem;
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+@media (max-width: 800px) {
+  .quote-grid { grid-template-columns: 1fr; }
+}
+
+/* Survey charts stacked full-width so labels stay legible. */
+.survey-figures {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+/* Survey -> spec dos and don'ts table */
+.dodont-table { font-size: 0.9rem; }
+.dodont-table thead th {
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  background: color-mix(in srgb, var(--bg) 70%, var(--bg-elev));
+  text-align: left;
+  padding: 0.55rem 0.8rem;
+  border-bottom: 1px solid var(--line);
+}
+.dodont-table td { padding: 0.55rem 0.8rem; vertical-align: top; }
+.dodont-table td:first-child { color: var(--accent); font-weight: 600; }
+.dodont-table td:nth-child(2) { color: var(--rust); }
+.dodont-table td:nth-child(3) { color: var(--muted); }
+
+.models-figs { display: grid; grid-template-columns: 1fr 1.25fr; gap: 1rem; align-items: start; }
+
+/* ===== 05 HOUSE OF QUALITY: TOP SPECS + CONFLICTS TABLE ===== */
+
+/* Top specs: ranked list with target and relative importance */
+.spec-list {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.spec-list li {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1.6fr) minmax(0, 1fr) 4rem;
+  gap: 0.75rem;
+  align-items: center;
+  padding: 0.65rem 0.9rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.spec-list li:last-child { border-bottom: 0; }
+
+.spec-rank {
+  width: 1.7rem;
+  height: 1.7rem;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #f7f3ea;
+  font-size: 0.85rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.spec-name { font-weight: 600; color: var(--ink); }
+
+.spec-target { color: var(--ink); font-variant-numeric: tabular-nums; }
+.spec-target small { color: var(--muted); font-size: 0.85em; }
+
+.spec-pct {
+  text-align: right;
+  font-weight: 700;
+  color: var(--rust);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Conflicts table (replaces the HoQ roof) */
+.conflict-table { font-size: 0.92rem; margin-top: 1rem; }
+
+.conflict-table thead th {
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 600;
+  background: color-mix(in srgb, var(--bg) 70%, var(--bg-elev));
+  text-align: left;
+  padding: 0.55rem 0.8rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.conflict-table td { padding: 0.6rem 0.8rem; vertical-align: top; }
+.conflict-table td:nth-child(1),
+.conflict-table td:nth-child(2) { font-weight: 600; color: var(--ink); }
+.conflict-table td:nth-child(4) { color: var(--muted); }
+.conflict-table td:nth-child(3) { white-space: nowrap; }
+.conflict-table tr:last-child td { border-bottom: 0; }
+
+.corr {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  padding: 0.12rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+}
+
+.corr-neg  { color: var(--rust);    background: var(--rust-bg); border-color: color-mix(in srgb, var(--rust) 35%, transparent); }
+.corr-mild { color: #7a4a12;        background: #f9e6cc;       border-color: #e6c49a; }
+.corr-pos  { color: var(--ok-ink);  background: var(--ok-bg);  border-color: color-mix(in srgb, var(--ok-ink) 30%, transparent); }
+
+@media (max-width: 640px) {
+  .spec-list li {
+    grid-template-columns: 2rem minmax(0, 1fr) 3.5rem;
+  }
+  .spec-target { grid-column: 2 / 3; }
+  .spec-pct { grid-row: 1 / 3; grid-column: 3; }
+}
+
+/* ===== SECTIONS 06-08: IDEA GENERATION, 6-3-5, PRELIM, FEEDBACK =====
+   Paste at the end of style.css. Needs .quote-grid / .quote-callout from the
+   needfinding CSS (Section 2) and .data-table from the base style.css. */
+
+/* Concept cards (06) */
+.concept-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+.concept-card {
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1rem 1rem 1.1rem;
+}
+.concept-card h3 { margin: 0 0 0.2rem; font-size: 1.05rem; }
+.concept-note {
+  margin: 0 0 0.6rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.concept-card .plain-list { margin-bottom: 0; font-size: 0.95rem; }
+.concept-card-lead { border-color: var(--rust); background: var(--rust-bg); }
+.concept-card-lead .concept-note { color: var(--rust); }
+
+/* Pivot callout (06) */
+.pivot-box {
+  background: var(--rust-bg);
+  border-left: 3px solid var(--rust);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 0.8rem 1rem 0.9rem;
+  margin: 0 0 1em;
+}
+.pivot-box p { margin: 0; }
+.pivot-tag {
+  display: block;
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--rust);
+  margin-bottom: 0.3rem;
+}
+
+/* Tables for 6-3-5 and feedback */
+.brain-table { font-size: 0.92rem; }
+.brain-table thead th {
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 600;
+  background: color-mix(in srgb, var(--bg) 70%, var(--bg-elev));
+}
+.brain-table td:first-child { font-weight: 600; color: var(--ink); width: 11rem; }
+.brain-table td ul { margin: 0; padding-left: 1.1rem; }
+.brain-table td li { margin: 0.2em 0; }
+.brain-table tr:last-child td { border-bottom: 0; }
+.brain-rounds td:nth-child(3) { color: var(--muted); }
+.brain-total td { background: color-mix(in srgb, var(--bg) 60%, var(--bg-elev)); }
+.table-note { margin: 0.75rem 0 0; font-size: 0.88rem; color: var(--muted); }
+
+/* Feedback findings (08) */
+.finding-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.finding {
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--accent-2);
+  border-radius: var(--radius);
+  padding: 1rem 1.1rem 1.15rem;
+}
+.finding h3 { margin: 0.35rem 0 0.4rem; }
+.finding p { margin: 0; }
+.finding-tag {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.12rem 0.5rem;
+  border-radius: 999px;
+}
+.finding-ok { border-top-color: var(--ok-ink); }
+.finding-ok .finding-tag { color: var(--ok-ink); background: var(--ok-bg); }
+.finding-open { border-top-color: var(--rust); }
+.finding-open .finding-tag { color: var(--rust); background: var(--rust-bg); }
+
+@media (max-width: 800px) {
+  .concept-grid,
+  .finding-grid { grid-template-columns: 1fr; }
+  .brain-table td:first-child { width: auto; }
+}
+
+/* Same-size, centered image boxes */
+.zoom-grid figure { display: flex; flex-direction: column; margin: 0; }
+.zoom-grid .zoom {
+  display: flex; align-items: center; justify-content: center;
+  height: 360px;            /* every image sits in the same box, so midpoints line up */
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+  overflow: hidden;
+  cursor: zoom-in;
+}
+.zoom-grid .zoom img {
+  max-width: 100%; max-height: 100%;
+  width: auto; height: auto;
+  object-fit: contain;
+  transition: transform .2s ease;
+}
+.zoom-grid .zoom:hover img { transform: scale(1.03); }
+
+/* Popup viewer */
+#lightbox {
+  border: 0; padding: 0; margin: 0;
+  width: 100vw; height: 100vh;
+  max-width: 100vw; max-height: 100vh;
+  background: rgba(0,0,0,.85);
+  cursor: zoom-out;
+}
+#lightbox[open] { display: flex; align-items: center; justify-content: center; }
+#lightbox::backdrop { background: transparent; }
+#lightbox img {
+  max-width: 94vw; max-height: 94vh;
+  width: auto; height: auto;
+  transform: none !important;
+  border-radius: 6px;
+}
+
+/* Clips row: same box height and midline as the image rows */
+.clip-grid figure { display: flex; flex-direction: column; margin: 0; }
+.clip-grid video.clip {
+  display: block;
+  width: 100%;
+  height: 360px;
+  object-fit: contain;
+  background: #000;
+}
+.clip-grid.clip-single {
+  grid-template-columns: minmax(0, 640px);
+  justify-content: center;
+}
+
+.figure-grid.figure-single {
+  grid-template-columns: minmax(0, 560px);
+  justify-content: center;
 }

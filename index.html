@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Artemis — SmartFan Redesign | ME 392M Product Design | Jason</title>
+  <title>SmartFan Redesign | ME 392M Product Design | Jason</title>
   <meta name="description" content="Semester portfolio for a tower-fan redesign for indoor endurance athletes. ME 392M Product Design, Fall 2026.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,6 +27,9 @@
     Preview: open this file in a browser. No build step. See README.md.
   -->
 </head>
+
+
+
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
 
@@ -34,7 +37,7 @@
   <!-- Add, rename, or reorder links here to match sections below. -->
   <header class="site-header">
     <div class="bar">
-      <a class="wordmark" href="#top">Artemis</a>
+      <a class="wordmark" href="#top">SmartFan</a>
       <nav class="site-nav" aria-label="Portfolio sections">
         <a href="#mission">Mission</a>
         <a href="#needfinding">Needfinding</a>
@@ -54,54 +57,81 @@
 
   <main id="main">
 
+
+
+
     <!-- ===== HERO ======================================================== -->
     <!-- Product title, course line, and the main photo of the works-like unit. -->
     <div class="hero">
       <div class="wrap-text">
         <p class="hero-kicker">ME 392M Product Design &nbsp;·&nbsp; Fall 2026</p>
-        <h1>Artemis</h1>
-        <p class="hero-lead">A wall-outlet tower fan redesigned so indoor endurance athletes can finish a planned trainer or treadmill session without stopping to chase the heat.</p>
+        <h1>SmartFan</h1>
+        <p class="hero-tagline">From a smarter training fan to a smarter sleep fan.</p>
+        <p class="hero-lead">A bedside tower fan that cools you down to fall asleep, warms the air and brightens a sunrise light to wake you, and doubles as heart-rate-following airflow for indoor training.</p>
+        <ul class="hero-chips" aria-label="Modes">
+          <li>Sleep</li>
+          <li>Workout</li>
+        </ul>
         <p class="hero-meta">
-          Jason <!-- TODO: add last name if you want it on the page -->
+          Jason Sharer
           &nbsp;·&nbsp; The University of Texas at Austin
-          &nbsp;·&nbsp; SmartFan redesign
         </p>
       </div>
-      <figure class="wrap">
-        <!-- When you have the hero photo, save it as assets/00-hero.png (or .jpg)
-             and change the src below. -->
-        <img src="assets/00-hero.placeholder.svg" alt="TODO: hero photograph of the Artemis works-like prototype">
-        <figcaption>TODO: photograph the finished (or as-built) works-like unit in a clean three-quarter view. Save as <span class="path">assets/00-hero.png</span> (or .jpg) and update the <code>src</code> on this image. A short caption can name the scale (~1 ft) and the main modules: PWM fan, heater path, TFT, joystick, and encoder.</figcaption>
+      <figure >
+        <img src="assets/00-hero.jpg" alt="TODO: Photograph of the SmartFan looks-like prototype">
+        <figcaption>Scale (~2 ft tall) looks-like prototype with capabilites for expansion to a Beta Prototype. Visible are the bottom rung of LED strips, recessed heater, exit griles, screen, and joystick controleler</figcaption>
       </figure>
     </div>
 
+
+
+
+
+
     <!-- ===== SECTION 1: MISSION STATEMENT ================================ -->
-    <!-- Edit the mission paragraph in this section. Optional sleep/wake
-         sentence is in the TODO box — add it only if you want that in scope. -->
     <section class="content-section" id="mission">
       <header class="section-head">
         <div>
           <span class="section-kicker">01</span>
           <h2>Mission statement</h2>
         </div>
-        <aside class="metric">
-          <span class="metric-label">Key metric</span>
-          <p>Keep planned indoor sessions on track — cooling that follows effort, with no mid-session hands-on aiming or speed changes.</p>
-        </aside>
       </header>
       <div class="section-body">
-        <p>The SmartFan redesign is for high-volume indoor endurance athletes like Alex: college and early-career triathletes who train on a personal bike trainer (or treadmill) in tight home spaces, often around roommates, and already use heart-rate monitoring. Heat from sun through a window, a garage, or body heat trapped in a small room can force an early stop, a pace or power drop, or a shortened cooldown, and today’s portable or room fans are usually set once before the session, easy to forget, and awkward to adjust once the workout has started.</p>
-        <p>The redesign aims to deliver directed, outdoor-like airflow that can automatically follow effort — for example a Bluetooth heart-rate stream from a watch or chest strap the athlete already wears — without a mandatory app or an extra wearable, and without mid-session hands-on aiming or speed changes. It should stay quiet enough for music, TV, or headphones, fit the existing training footprint with little added cleanup, and set up quickly as a wall-outlet tower rather than a worn cooling device. The job is to keep planned sessions on track, not just to make the room colder.</p>
-        <div class="todo">
-          <span class="todo-tag">Optional</span>
-          Sleep / wake / sunrise-light use showed up later in the prototype punch list, not in the Assignment II research. Add one sentence here only if you want the page to cover that expanded product concept.
+        <div class="mission-callout">
+          <span class="mission-callout-tag">Mission</span>
+          <p><strong>Design a household tower fan that uses BLE heart-rate to manipulate airlfow, 
+            so indoor endurance athletes recieve adequate cooling during an entire session without touching the system.</strong></p>
         </div>
+
+        <p>SmartFan started as an <em>effort-linked training fan</em>: a household tower fan that automatically scales airflow with a BLE heart-rate broadcast, for indoor endurance athletes who already wear an HR strap or watch. The original mission statement is summarized below.</p>
+
+        <table class="data-table mission-table">
+          <tbody>
+            <tr><th scope="row">Product description</th><td>A household tower fan redesign that automatically scales airflow speed with a BLE heart-rate broadcast.</td></tr>
+            <tr><th scope="row">Key goals</th><td> <ul><li> Beta test on a real training session. </li> <li>$250 budget.</li></ul></td></tr>
+            <tr><th scope="row">Primary Market</th><td>Indoor endurance athletes who already wear HR tracking. </td></tr>
+            <tr><th scope="row">Secondary Markets</th><td><strong>Sleep</strong>, where you can't consciously control a fan and a physiological signal could.</td></tr>
+            <tr><th scope="row">Stakeholders</th><td>Endurance athletes, shared garage spaces</td></tr>
+            <tr><th scope="row">Avenues for creative design</th><td>Air path and duct, dynamic motor control, the BLE interface, cordless power, and haptic or optical status indicators.</td></tr>
+            <tr><th scope="row">Scope limits</th><td>No KICKR Headwind-level wind speeds, no companion app, no battery-life optimization.</td></tr>
+            <tr><th scope="row">State of the art</th><td><ul> <li>Wahoo KICKR Headwind: expensive, built to simulate wind rather than cool, and ANT+ connections only.</li> 
+              <li>Smart commodity fans run on time of day, not on the person.</li> 
+              <li>Box fans don't scale with effort.</li></ul></td></tr>
+          </tbody>
+        </table>
+
       </div>
     </section>
 
+
+
+
+
+
+
+
+
     <!-- ===== SECTION 2: CUSTOMER NEEDFINDING ============================= -->
-    <!-- Methods and findings are pre-filled from Assignment II. Do not invent
-         survey percentages. Drop charts into the two figures below. -->
     <section class="content-section" id="needfinding">
       <header class="section-head">
         <div>
@@ -109,64 +139,138 @@
           <h2>Customer needfinding</h2>
         </div>
         <aside class="metric">
-          <span class="metric-label">Key metric</span>
-          <p>5 stakeholder interviews and a survey of 14 responses, synthesized into a 22-need weighted list.</p>
+          <span class="metric-label">Summary</span>
+          <p>5 stakeholder interviews and a survey of 18 responses.</p>
         </aside>
       </header>
+
       <div class="section-body">
-        <p>Needfinding combined Green’s contextual needs analysis, five stakeholder interviews, and a survey. Sessions are typically 45–75+ minutes on a home bike trainer or treadmill; athletes already read heat through rising heart rate, breathing, sweat, and an effort drop; and current cooling is mostly set-and-forget, with mid-session adjustment strongly disliked.</p>
+        <p>Needfinding followed Green's contextual needs analysis (CNA): Five interviews with indoor endurance athletes, 
+          resulting in a combined context scenario, plus a survey of indoor athletes (18 responses). </p>
 
-        <h3 class="subhead">Interviews and context</h3>
-        <p>The five interview settings, later collapsed into a combined context scenario, were:</p>
-        <ul class="plain-list">
-          <li>Home treadmill by a window</li>
-          <li>Garage bike trainer</li>
-          <li>Cramped-room bike trainer</li>
-          <li>Living-room bike facing a TV</li>
-          <li>Home bike and treadmill</li>
-        </ul>
-        <p>The interviews repeatedly surfaced mid-session fan adjustment as friction, cramped or shared rooms as a hard constraint, noise conflict with music or TV, and a preference for set-and-forget or automatic cooling. One interviewee also valued controlled heat as training stress and did not cut quality work for it; that tension lives in the combined scenario, not in the primary persona.</p>
-
-        <h3 class="subhead">Survey</h3>
-        <p>The official Assignment II Survey tab records that 14 responses were obtained. Question-by-question charts were not filled on that tab, so they are reserved as figures below rather than invented here.</p>
-
-        <h3 class="subhead">Highest-weight customer needs</h3>
-        <p>The Final Customer Needs List carries 22 weighted needs. The weight-5 needs — the ones the redesign is most accountable to — are:</p>
-        <ul class="need-list">
-          <li>Sufficient airflow to manage heat, heart rate, and sweat</li>
-          <li>Reduced perceived effort</li>
-          <li>Works with any common Bluetooth Low Energy heart-rate device</li>
-          <li>No mandatory app or extra wearable</li>
-          <li>No mid-session stop, and no hands needed to adjust</li>
-          <li>Quick setup</li>
-          <li>Low adoption friction</li>
-          <li>Fits the existing training footprint</li>
-        </ul>
-        <p>Paste or screenshot the full 22-need list into the figure slot if you want every CN visible on this page, not only in the linked document.</p>
-
-        <div class="source-row">
-          <a href="https://docs.google.com/document/d/14DMTjWmcEd0ZHgrtwp-Fj-z0zdS4o1g9eIA6cBOzwkM/edit" rel="noopener">Final Customer Needs List</a>
-          <a href="https://docs.google.com/spreadsheets/d/1Orbsd52_qdlp3J3ArT4lkssIhHbHHjp5qDXkVM9A9i8/edit" rel="noopener">Assignment II workbook</a>
-          <a href="https://docs.google.com/spreadsheets/d/1A0cFllqrjMhO0USKNerrx8sN3f1niil0mACiZGetxOk/edit" rel="noopener">VoC complete</a>
-          <a href="https://docs.google.com/spreadsheets/d/1At53fKa15fTT-HfLSmdfaN5sA-bAFdnQcX33WLkvyHQ/edit" rel="noopener">HR Fan CNA workbook</a>
-        </div>
-        <div class="todo">
-          <span class="todo-tag">Links</span>
-          Before you submit the URL, set each Drive file to “anyone with the link can view,” or export a PNG/PDF and embed the export instead. Do not use the “Customer Needs Statements” doc — that file is for a different project (the multimeter).
-        </div>
+        <h2 class="subhead"><b>Interviews</b></h2>
+        <p>The five interviewees were all endurance athletes who train indoors, each in a different home setup: a treadmill by a sunny window,
+           a garage bike trainer, 
+           a cramped room, 
+           a living-room bike facing the TV, 
+           and a mixed bike-and-treadmill space. Interviees were only asked about their current experience with cooling management and their setup environment, not told what the current working solution was.
+           <br><br>Across them, four patterns repeated: <ul>
+            <li>Cooling is set before the session and left alone</li>
+            <li>Stopping mid-session to adjust cooling occurs and is disliked</li>
+            <li>Cramped space and cleanup make people reject extra gear</li> 
+            <li>Fan noise that drowns out music or TV is a problem</li>
+          </ul>
+          </p>
       </div>
 
-      <div class="figure-row figure-grid">
+      <div class="figure-row">
         <figure>
-          <img src="assets/02-needfinding-survey.placeholder.svg" alt="TODO: survey result charts">
-          <figcaption>TODO: survey charts or a Qualtrics / Canvas Assignment II export. Save as <span class="path">assets/02-needfinding-survey.png</span>. Only n = 14 is documented; do not invent further statistics.</figcaption>
+          <img src="assets/02-interviewees.png" alt="Matrix of the five interviewees: 
+          F24 life-long runner on a home treadmill by a window; 
+          F23 triathlete on a garage bike trainer; 
+          M20 triathlete in a cramped room; 
+          M22 triathlete on a living-room bike facing the TV; 
+          F22 triathlete using a home bike and treadmill. 
+          Columns show setting, how they cool today, and what stood out.">
+          <figcaption>The five interviewees, with their training environment, current cooling approach, and a notable finding.</figcaption>
+        </figure>
+      </div>
+
+      <div class="figure-row quote-grid">
+        <blockquote class="quote-callout">
+          <p>“The room is super cramped. If a fan is in the way, I just won't use it.”</p>
+          <footer>M20 · Cramped-room bike trainer</footer>
+        </blockquote>
+        <blockquote class="quote-callout">
+          <p>“I often cut the cooldown short because I'm hot and just ready to stop sweating.”</p>
+          <footer>M22 · Living-room bike facing the TV</footer>
+        </blockquote>
+        <blockquote class="quote-callout">
+          <p>“I don't currently use a fan because more stuff means more cleanup.”</p>
+          <footer>M22 · Living-room bike facing the TV</footer>
+        </blockquote>
+        <blockquote class="quote-callout">
+          <p>“It would be nice if it could respond to how hard I'm working so it ramps up when needed without me doing anything.”</p>
+          <footer>F22 · Home bike and treadmill</footer>
+        </blockquote>
+      </div>
+
+
+
+
+
+      <div class="section-body">
+        <h2 class="subhead"><b>Survey</b></h2>
+        <p>An online survey (27 Questions) hosted on Qualtrics with 18 responses. Surveys were sent to friends and family as well as hosted on a couple subreddits related to Garmin, Zwift, and Triathalons. 
+          <br><br>Respondents were mostly 18-24 and mostly identified as runners, with 94% of respondents using the treadmill in the past 3 months. 
+          <br><br> Heat is a real factort: <b>81%</b> said it had recenlty shortened a session or cooldown in the last month. 
+          <br> If offered a smart fan that tracks effort, they would reject it for the following reasons:
+          <ul>
+            <li> A paid subscription (87%) </li>
+            <li> A battery that dies mid-session (80%) </li>
+            <li> A setup that takes more than a minute (67%) </li>
+          </ul>
+          </p>
+      </div>
+
+      <div class="figure-row survey-figures">
+        <figure>
+          <img src="assets/02-survey-profile.png" alt="Respondent profile. Equipment used in the past three months (n=18): treadmill 94%, indoor bike 50%, rowing erg 28%, other 22%. Where they train most (n=17): gym 53%, home not garage 41%, garage 6%. Heart-rate monitoring (n=15): watch 73%, chest strap 20%, none 7%. Average 3.65 sessions per week and 46 minutes per session; 67% runners; 80% aged 18 to 24.">
+          <figcaption>Information about the individuals that responded to the survey.</figcaption>
         </figure>
         <figure>
-          <img src="assets/02-needfinding-needs.placeholder.svg" alt="TODO: full weighted customer-needs list">
-          <figcaption>TODO: screenshot or typographic export of the full 22-need weighted list (and, if you want it here, the combined context scenario). Save as <span class="path">assets/02-needfinding-needs.png</span>.</figcaption>
+          <img src="assets/02-survey-heat.png" alt="Left: how respondents deal with heat (n=16): room fan 63%, AC or lower thermostat 63%, fan built into equipment 50%, ice or cold water 38%, towel 31%, portable fan 19%. Right: how often heat shortened a session or cooldown in the last month (n=16): never 19%, once 19%, a few times 44%, about half the time 13%, most of the time 6%.">
+          <figcaption>Current cooling methods and how often heat shortened a session or cooldown in the last month</figcaption>
         </figure>
+        <figure>
+          <img src="assets/02-survey-priorities.png" alt="Mean ratings out of 100, n=15. Product priorities: moves air onto me without adjusting 71.3; quick setup and teardown 62.0; changes cooling as effort changes 53.3; stays quiet 38.0. Heart-rate fan: works with any common Bluetooth heart-rate device 68.7; would trust a fan to follow heart rate 60.7; would rather set speed myself 39.3. 80% want automatic profiles over the whole session; 60% would pick a fan aimed at them over AC or a vest.">
+          <figcaption>When surveyed on a potential new product to deal with cooling management, individuals listed priorities </figcaption>
+        </figure>
+        <figure>
+          <img src="assets/02-survey-dealbreakers.png" alt="Deal-breakers, share of 15 respondents: paid subscription 87%; battery dies mid-session 80%; difficult to set up 67%; extra thing to clean 60%; too big for the room 53%; requires a specific product ecosystem 47%; requires an additional wearable 40%; too loud 33%; requires an app every session 27%.">
+          <figcaption>What would stop respondents from using a cooling device even if it cooled them better.</figcaption>
+        </figure>
+      </div>
+
+      <div class="section-body">
+        <h3 class="subhead">Survey Results: dos and don'ts</h3>
+        <table class="data-table dodont-table">
+          <thead>
+            <tr><th scope="col">Do</th><th scope="col">Don't</th><th scope="col">Evidence</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Follow effort automatically, hands-free, for the whole session</td>
+              <td>Make users adjust speed or aim mid-set</td>
+              <td>-71.3% rated hands-free airflow as a priority <br>-80% want automatic profiles for an entire session, not just hard intervals</td></tr>
+            <tr><td>Work with any common Bluetooth heart-rate device</td>
+              <td>Lock into a specific ecosystem or require an extra wearable</td>
+              <td>“Works with any BLE device” 68.7/100 
+                <br> Ecosystem lock-in is a deal-breaker for 47%, An extra wearable is a dealbreaker for 40%</td></tr>
+            <tr><td>Free to use</td><td>Add a subscription</td><td>Subscription is a deal-breaker for 87%</td></tr>
+            <tr><td>Reliable, Long Lasting Power</td><td>Try to make a battery powered system</td><td> Battery dying mid-session is a dealbreaker for 80%</td></tr>
+            <tr><td>Set up in under a minute</td><td>Add multi-step setup</td><td>Quick setup was a priority for 62% of respondents <br> Setup over 1 min was a dealbreaker for 67%</td></tr>
+            <tr><td>No added cleanup</td><td>Produce a mess during operation</td><td>60% listed an extra thing to clean as a dealbreaker</td></tr>
+            <tr><td>Stay compact and aimed at the user</td><td>Take up more room than the athlete already has</td><td>Too big for the room: 53% deal-breaker; 60% would choose a fan aimed at them over AC (33%) or a vest (7%)</td></tr>
+            <tr><td>Keep an app optional, and keep noise reasonable</td><td>Require an app every session</td><td>App every session is the lowest-ranked deal-breaker (27%); too loud 33%; quiet rated 38.0/100</td></tr>
+        </table>
+      </div>
+
+      <div class="section-body">
+        <h3 class="subhead">Top customer needs</h3>
+        <p>The interviews and survey were synthesized into a weighted customer-needs list. The eight weight-5 needs, the ones the redesign is most accountable to, are:</p>
+        <ul class="need-list">
+          <li>Provides airflow sufficient to manage heat, lower HR, and sweat during hard efforts</li>
+          <li>Moves air in a way that reduces perceived effort</li>
+          <li>Works with any common streamable Bluetooth heart-rate device (watch or chest strap)</li>
+          <li>No mandatory app every session, and no additional wearable beyond what the athlete already uses</li>
+          <li>No stopping the session or using hands to aim or adjust speed once the workout begins</li>
+          <li>Can be set up and ready quickly</li>
+          <li>Has low total friction for adoption</li>
+          <li>Fits within the existing training footprint without requiring rearrangement</li>
+        </ul>
       </div>
     </section>
+
 
     <!-- ===== SECTION 3: PERSONA ========================================== -->
     <!-- Official Assignment II persona (Alex). Do not rebuild unless asked.
@@ -178,424 +282,788 @@
           <h2>Persona</h2>
         </div>
         <aside class="metric">
-          <span class="metric-label">Key metric</span>
-          <p>One primary composite persona, Alex, grounded in the five interviews and the combined context scenario.</p>
+          <span class="metric-label">Summary</span>
+          <p>One Persona, Alex, built as a synthesis of the five interviews and the combined context scenario.</p>
         </aside>
       </header>
       <div class="section-body">
-        <h3>Alex — Indoor endurance athlete</h3>
-        <p>Composite persona from the official Assignment II workbook.</p>
+        <h3>Alex: An indoor endurance athlete</h3>
       </div>
       <div class="figure-row figure-grid">
         <table class="persona-table">
           <tbody>
             <tr><th scope="row">Name</th><td>Alex</td></tr>
             <tr><th scope="row">Gender</th><td>Male</td></tr>
-            <tr><th scope="row">Age</th><td>College student – early-career</td></tr>
-            <tr><th scope="row">Occupation</th><td>Student or early career; trains around schedule</td></tr>
-            <tr><th scope="row">Lifestyle</th><td>High-volume endurance triathlete. Owns a personal indoor bike setup. Uses heart-rate monitoring. Trains indoors for convenience, traffic / daylight patterns / safety, and precise control over sessions. Trains in a tight, cramped space with multiple roommates.</td></tr>
-            <tr><th scope="row">Motivations</th><td>Complete quality sessions without interruption; manage heat so effort stays on plan.</td></tr>
-            <tr><th scope="row">Goals</th><td>Hit planned session goals; stay consistent; avoid cutting sessions or cooldowns solely due to heat.</td></tr>
-            <tr><th scope="row">Frustrations</th><td>Stopping mid-session to adjust the fan; frustrated with the overall ability of the current cooling system. Limited space that rejects extra hardware; frustrated with cleanup from added gear.</td></tr>
-            <tr><th scope="row">Needs / wants</th><td>Automatic or hands-free cooling response tied to perceived heat; a solution that fits the existing footprint without obstructing view or creating clutter; quiet enough to coexist with music or TV; wall-outlet tower form; minimal setup time.</td></tr>
-            <tr><th scope="row">Scenario of use</th><td>Mid-hard effort on a bike trainer at home. Heart rate rising, intensely sweating. The fan (if present) is already on but not powerful enough, or forgotten altogether. The athlete does not want to stop or add something in the way.</td></tr>
+            <tr><th scope="row">Age</th><td>22</td></tr>
+            <tr><th scope="row">Occupation</th><td>Student, trains around schedule</td></tr>
+            <tr><th scope="row">Lifestyle</th><td>High-volume endurance triathlete. Trains on a personal indoor bike in a cramped, shared space with multiple roommates.</td></tr>
+            <tr><th scope="row">Goals</th><td>Training for upcoming Race, ramping up the volume.</td></tr>
+            <tr><th scope="row">Frustrations</th><td> Frustrated with current cooling system that gets sweat everywhere in a shared space.</td></tr>
+            <tr><th scope="row">Needs / wants</th><td>Automatic or hands-free cooling response tied to perceived heat. A solution that fits the existing footprint. </td></tr>
+            <tr><th scope="row">Scenario of use</th><td>Longer efforts on a bike trainer at home. Heart rate rising, intensely sweating. The fan (out-of-reach) is already on but needs adjustment. The athlete does not want to stop to adjust.</td></tr>
           </tbody>
         </table>
         <figure>
-          <img src="assets/03-persona.placeholder.svg" alt="TODO: persona visual or training-setup photo">
-          <figcaption>TODO: a simple visual — a sketched headshot or a photo of a typical indoor trainer setup is enough. Save as <span class="path">assets/03-persona.png</span>.</figcaption>
+          <img src="assets/Persona.png" alt="Image of Persona (Alex) with a dorm room setup">
+          <figcaption>A photo of a standard student with a cramped student environment</figcaption>
         </figure>
       </div>
-      <div class="section-body">
-        <p>Alex is a composite grounded in the five stakeholder interviews listed above, plus the combined context scenario in the same Assignment II workbook. An earlier working draft left gender unspecified and described bike-and/or-treadmill use; the official jcs6999 persona on this page is the one used for the rest of the redesign.</p>
-        <div class="source-row">
-          <a href="https://docs.google.com/spreadsheets/d/1Orbsd52_qdlp3J3ArT4lkssIhHbHHjp5qDXkVM9A9i8/edit#gid=403932765" rel="noopener">Workbook tab 4) Persona</a>
-        </div>
       </div>
     </section>
 
     <!-- ===== SECTION 4: BLACK BOX AND FUNCTIONAL MODEL =================== -->
-    <!-- Starter HTML diagrams are a stopgap. Replace with scanned Oct 8
-         before models and drawn after models (assets/04-*.png). -->
     <section class="content-section" id="models">
       <header class="section-head">
         <div>
           <span class="section-kicker">04</span>
           <h2>Black box and functional model</h2>
         </div>
-        <aside class="metric metric-todo">
-          <span class="metric-label">Key metric <span class="tag-todo">TODO</span></span>
-          <p>Suggested: a complete before/after pair — two black boxes and two functional models — with a one-line caption on what changed (automatic response to effort, plus any added sleep/wake or heating path).</p>
-        </aside>
       </header>
       <div class="section-body">
-        <p>The original tower is shown first as a black box and as a function decomposition, then the redesign. Kickoff notes framed the starting box as inputs of energy, user command, and air, and outputs of cooled air to the user plus feedback. The after model adds an optional Bluetooth heart-rate stream, PWM-controlled airflow, on-unit override (joystick, encoder, TFT), and the later heater / light / alarm path if you include those functions in scope.</p>
-        <p>The HTML sketches below are a starter so this section is not blank. They are not a substitute for the class diagrams. Swap them for your scanned before models (Oct 8) and the after pair from the 10.27 submission or a fresh drawing.</p>
+        <p>A Tower fan takes in electricity, ambient air, and a user input, and puts out a fixed stream of circulating air.</p>
       </div>
 
-      <div class="model-grid">
-        <div class="model-card">
-          <h3>Before — black box <em>(starter)</em></h3>
-          <div class="blackbox">
-            <ul class="io">
-              <li>Electrical energy</li>
-              <li>User command (speed / aim)</li>
-              <li>Room air</li>
-            </ul>
-            <div class="box">Existing portable or room fan</div>
-            <ul class="io">
-              <li>Directed airflow</li>
-              <li>Noise and perceived cooling as feedback</li>
-            </ul>
-          </div>
-        </div>
-        <div class="model-card">
-          <h3>After — black box <em>(starter)</em></h3>
-          <div class="blackbox">
-            <ul class="io">
-              <li>Electrical energy</li>
-              <li>User command (joystick / encoder / TFT)</li>
-              <li>Room air</li>
-              <li>Optional BLE heart-rate stream</li>
-            </ul>
-            <div class="box">Artemis SmartFan</div>
-            <ul class="io">
-              <li>PWM-directed airflow</li>
-              <li>Planned heat / light / alarm</li>
-              <li>Visual and audible feedback</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <div class="figure-row figure-grid">
+      <div class="figure-row models-figs">
         <figure>
-          <img src="assets/04-blackbox-before.placeholder.svg" alt="TODO: before black-box diagram">
-          <figcaption>TODO: scanned before black box. <span class="path">assets/04-blackbox-before.png</span></figcaption>
+          <img src="assets/04-blackbox.png" alt="Black box of SmartFan. Inputs: electrical energy, room air, user command, and a BLE heart-rate signal. Outputs: directed airflow whose speed follows effort, status feedback, and heat and noise losses.">
+          <figcaption>Black box: the BLE heart-rate signal (rust) is the only new input; the outputs stay the same, but airflow now follows effort.</figcaption>
         </figure>
         <figure>
-          <img src="assets/04-blackbox-after.placeholder.svg" alt="TODO: after black-box diagram">
-          <figcaption>TODO: after black box. <span class="path">assets/04-blackbox-after.png</span></figcaption>
-        </figure>
-        <figure>
-          <img src="assets/04-functional-before.placeholder.svg" alt="TODO: before functional model">
-          <figcaption>TODO: before functional model. <span class="path">assets/04-functional-before.png</span></figcaption>
-        </figure>
-        <figure>
-          <img src="assets/04-functional-after.placeholder.svg" alt="TODO: after functional model">
-          <figcaption>TODO: after functional model. <span class="path">assets/04-functional-after.png</span></figcaption>
+          <img src="assets/04-functional.png" alt="Functional model of SmartFan with energy, air, and signal chains. Heart-rate sensing, HR-to-speed mapping, and motor speed control are highlighted as added by the redesign.">
+          <figcaption>Functional model: energy (thick), air (thin), and signal (dashed) flows. Rust marks the functions the redesign adds: sense HR, map HR to speed, and control motor speed.</figcaption>
         </figure>
       </div>
     </section>
 
-    <!-- ===== SECTION 5: HOUSE OF QUALITY ================================= -->
+ <!-- ===== SECTION 5: HOUSE OF QUALITY ================================= -->
     <!-- The HoQ figure is full-width (class figure-hoq) so a 20×25 matrix
-         stays readable. Export a zoomable PNG of the whole house. -->
+         stays readable. Conflicts are shown as a table instead of a roof. -->
     <section class="content-section" id="hoq">
       <header class="section-head">
         <div>
           <span class="section-kicker">05</span>
           <h2>House of Quality</h2>
         </div>
-        <aside class="metric">
-          <span class="metric-label">Key metric</span>
-          <p>First-pass house: 20 VoC-style customer statements × 25 engineering requirements (9/3/1 matrix, including the roof / conflicts). Final needs list has 22 weighted CNs — confirm the submitted house used 20+ on both sides.</p>
-        </aside>
       </header>
+
       <div class="section-body">
-        <p>The House of Quality translates the customer-need list into measurable engineering requirements and shows which specs matter most for concept selection. The best Drive file on hand is the SmartFan HoQ First Pass: 20 VoC-style statements, 25 engineering requirements, a first-pass 9/3/1 relationship matrix, and a conflicts / roof. Tab 8 of the official Assignment II workbook started ER headers but is not a finished house.</p>
-        <div class="todo">
-          <span class="todo-tag">TODO</span>
-          If a later Canvas HoQ superseded the First Pass, export that file instead and caption the top five technical-importance characteristics from it. Suggested metric to write on the callout once you have the file: the top-5 ERs by technical importance, each with a target value and units (for example outlet velocity, dBA at 1 m, setup time, footprint, BLE compatibility).
-        </div>
-        <div class="source-row">
-          <a href="https://docs.google.com/spreadsheets/d/1WA-wWZUNxIZjrpyU8m8mLFhoeJtmNxlfnuKK07nND7k/edit" rel="noopener">HoQ First Pass</a>
-          <a href="https://docs.google.com/document/d/14DMTjWmcEd0ZHgrtwp-Fj-z0zdS4o1g9eIA6cBOzwkM/edit" rel="noopener">Final needs (CN side)</a>
-        </div>
+        <p>The House of Quality translates 20 weighted customer needs into 25 measurable engineering requirements for the heart-rate-linked SmartFan. This analysis came before the sleep pivot, so it covers the training fan only. Each cell scores how strongly a requirement satisfies a need (9 strong, 3 medium, 1 weak), and the bottom rows roll those scores up, weighted by need importance, into an absolute and a relative importance for every requirement.</p>
       </div>
+
       <div class="figure-hoq-wrap">
         <figure class="figure-hoq">
-          <img src="assets/05-hoq.placeholder.svg" alt="TODO: full House of Quality matrix">
-          <figcaption>TODO: export a wide, zoomable PNG of the full HoQ matrix so the CN–ER relationships are actually legible on this page (a live spreadsheet embed is optional, but an image is safer for graders). Save as <span class="path">assets/05-hoq.png</span>. This figure is styled to allow horizontal scrolling if the export is very wide.</figcaption>
+          <img src="assets/HoQ.png" alt="House of Quality matrix for SmartFan: 20 customer needs with weights of 1 to 5 down the left, 25 engineering requirements with rotated headers and ideal targets across the top, a 9/3/1 relationship matrix, and absolute and relative importance rows at the bottom. The top five requirements by relative importance are air velocity 8.6%, setup time 7.0%, any BLE HR device 6.9%, auto speed levels 6.2%, and no app or subscription 6.1%.">
+          <figcaption>House of Quality for the heart-rate-linked SmartFan: 20 customer needs × 25 engineering requirements. Cell shading shows relationship strength; the gold headers and rank badges mark the top five requirements by relative importance. Engineering-requirement conflicts are listed in the table below instead of a roof.</figcaption>
         </figure>
+      </div>
+
+      <div class="section-body wide">
+        <h3 class="subhead">Top specs</h3>
+        <p>Five requirements carry the most relative importance. Together they account for about 35% of the total, and they line up with the survey: strong directed airflow, fast setup, and no ecosystem lock-in or mandatory app.</p>
+        <ol class="spec-list">
+          <li>
+            <span class="spec-rank">1</span>
+            <span class="spec-name">Directed air velocity at 1–1.5 m</span>
+            <span class="spec-target">≥ 3.5 m/s <small>(marginal ≥ 2.0)</small></span>
+            <span class="spec-pct">8.6%</span>
+          </li>
+          <li>
+            <span class="spec-rank">2</span>
+            <span class="spec-name">Setup time, stored to running</span>
+            <span class="spec-target">≤ 20 s <small>(marginal ≤ 30)</small></span>
+            <span class="spec-pct">7.0%</span>
+          </li>
+          <li>
+            <span class="spec-rank">3</span>
+            <span class="spec-name">BLE compatibility, standard HR profile</span>
+            <span class="spec-target">Yes, any device</span>
+            <span class="spec-pct">6.9%</span>
+          </li>
+          <li>
+            <span class="spec-rank">4</span>
+            <span class="spec-name">Discrete auto speed levels</span>
+            <span class="spec-target">≥ 4 <small>(or continuous)</small></span>
+            <span class="spec-pct">6.2%</span>
+          </li>
+          <li>
+            <span class="spec-rank">5</span>
+            <span class="spec-name">Core function without mandatory app or subscription</span>
+            <span class="spec-target">Yes</span>
+            <span class="spec-pct">6.1%</span>
+          </li>
+        </ol>
+      </div>
+
+      <div class="section-body wide">
+        <h3 class="subhead">Engineering-requirement conflicts</h3>
+        <p>Instead of a roof, the correlations between requirements are listed here. Seven pairs pull against each other and three reinforce each other; the conflicts are the trade-offs that concept generation has to resolve.</p>
+        <table class="data-table conflict-table">
+          <thead>
+            <tr>
+              <th scope="col">Requirement A</th>
+              <th scope="col">Requirement B</th>
+              <th scope="col">Correlation</th>
+              <th scope="col">Design implication</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Higher air velocity / CFM</td>
+              <td>Lower noise (dB)</td>
+              <td><span class="corr corr-neg">− Negative</span></td>
+              <td>Stronger airflow usually increases noise; use an efficient blade and duct design or a quiet mode.</td>
+            </tr>
+            <tr>
+              <td>Higher air velocity</td>
+              <td>Lower power (W)</td>
+              <td><span class="corr corr-neg">− Negative</span></td>
+              <td>More airflow costs more power; balance for efficiency.</td>
+            </tr>
+            <tr>
+              <td>Smaller footprint</td>
+              <td>Higher stability</td>
+              <td><span class="corr corr-neg">− Negative</span></td>
+              <td>A narrow base tips more easily; use a weighted or wider low-profile base.</td>
+            </tr>
+            <tr>
+              <td>Faster setup time</td>
+              <td>BLE pairing reliability</td>
+              <td><span class="corr corr-neg">− Negative / trade-off</span></td>
+              <td>Auto-reconnect helps, but first-time pairing or multiple devices can add steps.</td>
+            </tr>
+            <tr>
+              <td>More speed levels / continuous control</td>
+              <td>Simpler override / no app</td>
+              <td><span class="corr corr-mild">− Mild negative</span></td>
+              <td>Richer control can tempt app dependence; keep the physical override simple.</td>
+            </tr>
+            <tr>
+              <td>Taller height for coverage</td>
+              <td>Smaller footprint / portability</td>
+              <td><span class="corr corr-mild">− Mild negative</span></td>
+              <td>Height helps aim at the torso but adds tip risk and visual bulk.</td>
+            </tr>
+            <tr>
+              <td>Directed aim range</td>
+              <td>No line-of-sight block</td>
+              <td><span class="corr corr-mild">− Mild negative</span></td>
+              <td>Wide oscillation or a tall head can obstruct the view; prefer focused or low-profile aim.</td>
+            </tr>
+            <tr>
+              <td>Lower HR-to-airflow latency</td>
+              <td>Connection reliability</td>
+              <td><span class="corr corr-pos">+ Positive</span></td>
+              <td>Both benefit from a solid BLE implementation.</td>
+            </tr>
+            <tr>
+              <td>Zero mid-session interactions</td>
+              <td>Easy manual override</td>
+              <td><span class="corr corr-pos">+ Positive</span></td>
+              <td>They can coexist if the override is optional and never required.</td>
+            </tr>
+            <tr>
+              <td>Any BLE device + no app/subscription</td>
+              <td>Low-friction adoption</td>
+              <td><span class="corr corr-pos">+ Strong positive</span></td>
+              <td>Directly supports the biggest deal-breakers from the survey.</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </section>
 
     <!-- ===== SECTION 6: IDEA GENERATION ================================== -->
-    <!-- Four method slots match the class sequence. Link to the Idea Bank. -->
+    <!-- Replaces the whole <section id="ideation"> block. The modified 6-3-5 is
+         its own section right after this one (id="brainwriting"). -->
     <section class="content-section" id="ideation">
       <header class="section-head">
         <div>
           <span class="section-kicker">06</span>
           <h2>Idea generation</h2>
         </div>
-        <aside class="metric metric-todo">
-          <span class="metric-label">Key metric <span class="tag-todo">TODO</span></span>
-          <p>Suggested: count of distinct concepts in the Idea Bank, plus the four required methods shown (mind map, 6-3-5 or C-Sketch, TRIZ on HoQ conflicts, and five detailed redesign sketches).</p>
-        </aside>
       </header>
+
       <div class="section-body">
-        <p>Ideas were generated with the class methods — a mind map, a collaborative 6-3-5 or C-Sketch, TRIZ applied to HoQ conflicts, and five detailed redesign sketches — and then captured in the Concept Gen Idea Bank. The photos themselves were not in Drive at the time this page was built; they should come from the Canvas 10.27 concept-generation submission or from phone photos of the session.</p>
-        <div class="source-row">
-          <a href="https://www.notion.so/4094094090b68101b30dd0606e6219fa" rel="noopener">Concept Gen Idea Bank</a>
-        </div>
+        <h2>Major Pivot</h2>
+        <p>Everything up to the House of Quality was about the inital concept: a Smart Fan for Athletes that follows your heart rate during an indoor workout.</p> 
+        <p>Going into concept generation, some of my interviewees had expressed a mixed opinion on the usefulness of a heart-rate control fan for training. Idea generation was where I tested that.</p>
+        <p>The Concept Generation section asked for a mind map, a collaborative brainwriting, TIPS/TRIZ applied to the biggest conflicts in the House of Quality, and five annotated redesign sketches. 
+        The collaborative round did most of the work, so it has its own section next: <a href="#brainwriting">modified 6-3-5</a></p>
+
+        <h3 class="subhead">Collaborative Brainwriting</h3>
+        <p>To keep the sessions pointed, I seeded them with three directions that all share one tower-fan form factor.</p>
       </div>
-      <div class="figure-row figure-grid">
+
+      <div class="figure-row concept-grid">
+        <article class="concept-card">
+          <h3>1 · Base HR tower</h3>
+          <p class="concept-note">Closest to a conventional tower fan.</p>
+          <ul class="plain-list">
+            <li>Familiar shape, airflow design, and power design</li>
+            <li>Adds a Bluetooth heart-rate input that sets fan speed by heart-rate zone</li>
+            <li>Simple preset output profiles as an option</li>
+          </ul>
+        </article>
+        <article class="concept-card concept-card-lead">
+          <h3>2 · Sleep-science tower</h3>
+          <p class="concept-note">The strongest concept.</p>
+          <ul class="plain-list">
+            <li>Same form factor, aimed at sleep and wellness</li>
+            <li>Heart-rate data shapes airflow across the night</li>
+            <li>Hatch-style sunrise light and a speaker for the alarm</li>
+            <li>A heating element timed to the wake-up</li>
+          </ul>
+        </article>
+        <article class="concept-card">
+          <h3>3 · Athletic-focus tower</h3>
+          <p class="concept-note">The same architecture, pushed for training.</p>
+          <ul class="plain-list">
+            <li>Higher airflow and swappable exit grilles to aim at a rider or a treadmill runner</li>
+            <li>Wind-training and mild heat-training modes, and misting for cooldown</li>
+            <li>Heart-rate zones set the intensity so it stays hands-free</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="section-body">
+        <h3 class="subhead">The pivot to sleep</h3>
+        <div class="pivot-box">
+          <span class="pivot-tag">Pivot</span>
+          <p>The sessions identified sleep as another time a heart-rate-controlled fan would help, 
+            and a stronger one in one respect: 
+            someone asleep cannot get up to adjust the fan, so automatic control makes more sense. 
+            SmartFan stopped being a training fan with extras and became a <strong>sleep-first</strong> fan that modulates temperature as you sleep, warms the air and brightens a sunrise light to wake you, and keeps heart-rate-following airflow as an optional Workout mode.</p>
+        </div>
+        <p>The inspiration for the sleep concept came from two products: Eight Sleep, a mattress system that regulates bed temperature through the night, and the Hatch alarm clock, which wakes you with light and sound. I wanted to try heat, sound, and light as extra features on top of the fan's airflow.</p>
+
+        <h3 class="subhead">What I would redo</h3>
+        <p>The needfinding interviews, the survey, the persona, the models, and the House of Quality in sections 2 to 5 were all done for the initial concept, before the pivot. Apart from the three sessions in the next section, nobody was asked what they need from a fan at night. If I had more time, the next step at this point should have been to redo the interviews and the House of Quality for the sleep tower idea.</p>
+      </div>
+
+      <div class="figure-row figure-grid three zoom-grid">
         <figure>
-          <img src="assets/06-ideation-mindmap.placeholder.svg" alt="TODO: mind map">
-          <figcaption>TODO: mind map. <span class="path">assets/06-ideation-mindmap.png</span></figcaption>
+          <a class="zoom" href="assets/mindmap.png">
+            <img src="assets/mindmap.png" alt="Mind map of fan and cooling ideas from the concept-generation assignment.">
+          </a>
+          <figcaption>Mind map from the concept-generation assignment.</figcaption>
         </figure>
         <figure>
-          <img src="assets/06-ideation-635.placeholder.svg" alt="TODO: 6-3-5 or C-Sketch sheets">
-          <figcaption>TODO: 6-3-5 or C-Sketch. <span class="path">assets/06-ideation-635.png</span></figcaption>
+          <a class="zoom" href="assets/sketchesp1.png">
+            <img src="assets/sketchesp1.png" alt="Annotated sketches, page 1: Form I base idea and Form II sleep-cloak concept with labeled features.">
+          </a>
+          <figcaption>Redesign sketches, page 1: the base HR tower (Form I) and the maximalist sleep concept (Form II).</figcaption>
         </figure>
         <figure>
-          <img src="assets/06-ideation-triz.placeholder.svg" alt="TODO: TRIZ on HoQ conflicts">
-          <figcaption>TODO: TRIZ on HoQ conflicts. <span class="path">assets/06-ideation-triz.png</span></figcaption>
-        </figure>
-        <figure>
-          <img src="assets/06-ideation-sketches.placeholder.svg" alt="TODO: five detailed redesign sketches">
-          <figcaption>TODO: the five detailed redesign sketches (one composite or a contact sheet). <span class="path">assets/06-ideation-sketches.png</span></figcaption>
+          <a class="zoom" href="assets/sketchesp2.png">
+            <img src="assets/sketchesp2.png" alt="Annotated sketches, page 2: Forms III to V, including a combined athletic and sleep tower and a mid-tier design.">
+          </a>
+          <figcaption>Redesign sketches, page 2: Forms III–V, including the combined athletic and sleep tower and a mid-tier design.</figcaption>
         </figure>
       </div>
     </section>
 
+        <!-- ===== SECTION 6b: MODIFIED 6-3-5 (SEEDED BRAINWRITING) ============ -->
+    <!-- NEW section. Paste it right after the closing </section> of #ideation.
+         Optional: add <a href="#brainwriting">6-3-5</a> after the Ideation link in the nav. -->
+    <section class="content-section" id="brainwriting">
+      <header class="section-head">
+        <div>
+          <span class="section-kicker">06b</span>
+          <h2>Modified 6-3-5: Collaborative Brainwriting</h2>
+        </div>
+      </header>
+
+      <div class="section-body">
+        <p>A standard 6-3-5 puts six people in a room; each writes three ideas, then passes the sheet on, five times, building on one another’s ideas. I changed the format because a room of people who are not keyed into the problem would be inventing inspiration cold. Instead I gave each person something to react to. Most of the insight in idea generation came from these sessions, so they get their own section.</p>
+
+        <h3 class="subhead">How the 6-3-5 method was modified</h3>
+      </div>
+
+      <div class="section-body wide">
+        <table class="data-table brain-table">
+          <thead>
+            <tr>
+              <th scope="col"></th>
+              <th scope="col">Standard 6-3-5</th>
+              <th scope="col">What I ran</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>People</td>
+              <td>Six in a group</td>
+              <td>Three people, each in a separate session of about 40 minutes</td>
+            </tr>
+            <tr>
+              <td>Starting point</td>
+              <td>Blank sheets</td>
+              <td>A project briefing, then three seeded concept directions described one at a time</td>
+            </tr>
+            <tr>
+              <td>Contributing ideas</td>
+              <td>Three written ideas per round</td>
+              <td>Open, unstructured, stream-of-consciousness reactions to each concept, then a combined product idea of the participant’s own to finish</td>
+            </tr>
+            <tr>
+              <td>Building on others</td>
+              <td>Sheets passed around the table</td>
+              <td>A follow-up with each person to weigh in on the other participants’ suggestions</td>
+            </tr>
+            <tr>
+              <td>Record</td>
+              <td>The passed sheets</td>
+              <td>My written session notes. There are no photos of this session.</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="table-note">The participants are described by role only: a marketing professional who is a mother and a moderate athlete; an engineer and recent graduate who is a heavy athlete; and a nurse and recent graduate who is a heavy athlete.</p>
+      </div>
+
+      <div class="section-body">
+        <h3 class="subhead">From the session notes</h3>
+        <p>These lines are copied from my own notes of each session, so they are my wording of what each person said, not recordings.</p>
+      </div>
+
+      <div class="figure-row quote-grid">
+        <blockquote class="quote-callout">
+          <p>“Major pivot suggestion: attach to bed frame.”</p>
+          <footer>Session 1 · marketing, mother, moderate athlete · session notes</footer>
+        </blockquote>
+        <blockquote class="quote-callout">
+          <p>“Sleep cycle related to temperature: often go to bed too cold, wake up too hot.”</p>
+          <footer>Session 2 · engineer, recent grad, heavy athlete · session notes</footer>
+        </blockquote>
+        <blockquote class="quote-callout">
+          <p>“Personally doesn't want to have to deal with another app or something like that.”</p>
+          <footer>Session 3 · nurse, recent grad, heavy athlete · session notes</footer>
+        </blockquote>
+        <blockquote class="quote-callout">
+          <p>“Sleep direction generated the strongest and most specific enthusiasm across interviewees.”</p>
+          <footer>My takeaway across all three sessions · session notes</footer>
+        </blockquote>
+      </div>
+
+      <div class="section-body wide">
+        <h3 class="subhead">Rounds, ideas, and insights</h3>
+        <table class="data-table brain-table brain-rounds">
+          <thead>
+            <tr>
+              <th scope="col">Round</th>
+              <th scope="col">Key ideas</th>
+              <th scope="col">Insight it led to</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Session 1</strong><br>Marketing, mother, moderate athlete</td>
+              <td>
+                <ul>
+                  <li>Base tower: oscillation is important; prefers wall power</li>
+                  <li>Sleep tower: change the air plume; attach it to the bed frame; hot flashes as a target use case; a pulsed heating element; white noise or beach sounds with a little heat; air purification or a humidifier; possible scent</li>
+                  <li>Combined idea: two models, one tuned for workouts and one for personal wellness</li>
+                </ul>
+              </td>
+              <td>Favored the sleep direction, especially bed-frame mounting and hot-flash response. If it is too complicated or app-heavy, people will not use it.</td>
+            </tr>
+            <tr>
+              <td><strong>Session 2</strong><br>Engineer, recent grad, heavy athlete</td>
+              <td>
+                <ul>
+                  <li>Base tower: adjustable angle so air reaches the body's center of mass; a swappable plume cover</li>
+                  <li>Sleep tower: people go to bed too cold and wake up too hot; aesthetics matter if it borrows Hatch features; a humidifier and purifier would be big additions; a display that reports Garmin stats and reads a morning report aloud</li>
+                  <li>Athletic tower: a speed profile and a settable screen on the fan instead of an app; misting is probably a poor fit because of water storage</li>
+                  <li>Combined idea: one screen for sleep mode and exercise mode</li>
+                </ul>
+              </td>
+              <td>Wanted a combined screen, with no extras like wind or heat modes. Questioned how much heating is realistic.</td>
+            </tr>
+            <tr>
+              <td><strong>Session 3</strong><br>Nurse, recent grad, heavy athlete</td>
+              <td>
+                <ul>
+                  <li>Base tower: a passive fan is nice, and full blast at the start is not always ideal; wants temperature sensing, a personal heart-rate baseline, and a button as a manual stop</li>
+                  <li>Sleep tower: music right as you wake, with no phone; unsure sleep diagnostics add much since a watch already provides them, though they could help with screenless BLE HR bands like Whoop or Oura; mounted horizontally with a clock screen on top, speakers on the sides, and light strips aimed at the sleeper</li>
+                  <li>Athletic tower: heat is useful for race days in a different climate, such as Phoenix; a humidifier could help</li>
+                </ul>
+              </td>
+              <td>Dual use is possible, but one shared design would force compromises on space, features, and specs, especially vertical versus horizontal.</td>
+            </tr>
+            <tr>
+              <td><strong>Across all three</strong></td>
+              <td>
+                <ul>
+                  <li>Bed-frame or horizontal mounting came up repeatedly for sleep</li>
+                  <li>Air-quality features (humidifier, purifier) came up in more than one session</li>
+                  <li>Heating got mixed reactions: some saw value for hot flashes or race-day simulation, others were skeptical</li>
+                  <li>Profiles and a screen were valued by athletes; complexity and app dependence worried casual users</li>
+                  <li>Plume adjustability and a physical override stayed important throughout</li>
+                </ul>
+              </td>
+              <td>Sleep was the strongest direction. Dual use is attractive but needs compromises, and there is probably a good overlap of people who track heart rate, are athletes, and want better sleep.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="section-body">
+        <h3 class="subhead">What it changed</h3>
+        <ul class="plain-list">
+          <li><strong>Sleep became the lead use case.</strong> The sleep tower, my seeded concept 2, is the one that carried the Hatch-style sunrise light, the speaker alarm, and the heating element for a warm wake into the build.</li>
+          <li><strong>A screen on the fan, not an app.</strong> Athletes asked for a screen and casual users worried about app dependence.</li>
+          <li><strong>Oscillation stayed out.</strong> It was requested in session 1, but the prototype was scoped without it.</li>
+          <li><strong>Not carried into this build:</strong> bed-frame or horizontal mounting, and the humidifier, purifier, and scent ideas. Good directions in general but avoiding scope creep.</li>
+        </ul>
+      </div>
+    </section>
+
+
+
     <!-- ===== SECTION 7: PRELIMINARY PROTOTYPING ========================== -->
-    <!-- 11/17 first prototype / breadboard MVP. Need at least three figures. -->
+    <!-- Replaces the whole <section id="prelim"> block. -->
     <section class="content-section" id="prelim">
       <header class="section-head">
         <div>
           <span class="section-kicker">07</span>
           <h2>Preliminary prototyping</h2>
         </div>
-        <aside class="metric metric-todo">
-          <span class="metric-label">Key metric <span class="tag-todo">TODO</span></span>
-          <p>Suggested: what the 11/17 MVP proved in one number (for example “motor spun on 12 V at the 1 ft scale”) and one sentence on what changed before the final works-like unit.</p>
-        </aside>
       </header>
+
       <div class="section-body">
-        <p>The 11/17 first prototype was a proof of direction, not the final unit: early prints, a 1 ft scale model, and a perfboard 12 V motor spin-up. Caption each figure with what that artifact proved — packaging, airflow path, or drive electronics — and what later changed in the works-like build (housing integration, PWM control, TFT / joystick / encoder, heater path, firmware v2).</p>
-        <div class="todo">
-          <span class="todo-tag">TODO</span>
-          Pull at least three figures from phone photos, Drive, or the 11/17 Canvas PDF. Crop and brighten if needed. Write one caption line per photo so a grader can tell the preliminary unit from the final one.
-        </div>
+        <p>The preliminary prototype was a works-like bench build. It was meant to answer three questions before I invested in a tower:
+          <ul> 
+            <li>can the board read my heart rate from my watch over Bluetooth?</li>
+            <li>can that number set a motor's speed smoothly? </li>
+            <li>is 20kHz PWM drive quiet enough?</li>
+          </ul>
+          </p>
+
+        <h2 class="subhead">What I built</h2>
+        <ul class="plain-list">
+          <li>An ESP32-S3 dev board as the brain, chosen for built-in BLE and flexible PWM</li>
+          <li>One IRLZ44N logic-level MOSFET switching a small 5 V brushed motor on the low side, with a flyback diode across the motor</li>
+          <li>A small fan blade on the motor and a push button to start and stop</li>
+          <li>A 5 V supply: a 2S LiPo through a 5 V buck converter, or a bench supply while developing</li>
+        </ul>
       </div>
-      <div class="figure-row figure-grid three">
+
+      <div class="figure-row figure-grid">
         <figure>
-          <img src="assets/07-prelim-01.placeholder.svg" alt="TODO: preliminary prototype photo 1">
-          <figcaption>TODO: early prints or 1 ft scale model. <span class="path">assets/07-prelim-01.png</span></figcaption>
+          <img src="assets/07-prelim-bench.jpg" alt="Bench setup: an ESP32-S3 dev board on a breakout, wired to a breadboard with the MOSFET circuit and a push button, next to a handheld oscilloscope showing a PWM waveform.">
+          <figcaption>The bench setup: ESP32-S3 dev board, breadboarded MOSFET drive, and a handheld oscilloscope on the PWM signal.</figcaption>
         </figure>
         <figure>
-          <img src="assets/07-prelim-02.placeholder.svg" alt="TODO: preliminary prototype photo 2">
-          <figcaption>TODO: perfboard power stage / 12 V motor spin-up. <span class="path">assets/07-prelim-02.png</span></figcaption>
+          <img src="assets/07-prelim-pwm-scope.jpg" alt="Close-up of the oscilloscope screen showing a square PWM waveform with a measured frequency of 20.00 kHz and a period of about 50 microseconds.">
+          <figcaption>The scope reads 20.00 kHz (a 50 µs period) on the MOSFET drive signal.</figcaption>
         </figure>
+      </div>
+
+      <div class="figure-row">
         <figure>
-          <img src="assets/07-prelim-03.placeholder.svg" alt="TODO: preliminary prototype photo 3">
-          <figcaption>TODO: a third view, or a spread from the 11/17 PDF. <span class="path">assets/07-prelim-03.png</span></figcaption>
+          <img src="assets/07-prelim-block-diagram.png" alt="Block diagram: a Garmin Forerunner 265 broadcasts heart rate over BLE to an ESP32-S3 dev board, which sends 8-bit 20 kHz PWM to an IRLZ44N MOSFET that switches a 5 V brushed DC motor with a small fan blade. A 5 V supply powers the board and the motor.">
+          <figcaption>Signal path of the works-like prototype: heart rate in over BLE, fan speed out through one MOSFET.</figcaption>
+        </figure>
+      </div>
+
+      <div class="section-body">
+        <h3 class="subhead">What it checked</h3>
+        <ul class="plain-list">
+          <li><strong>Heart rate over BLE.</strong> My Garmin broadcasts heart rate, and the ESP32-S3 subscribes to it. Because the board looks for the standard BLE heart-rate broadcast, any watch that broadcasts heart rate should work.</li>
+          <li><strong>Mapping to speed.</strong> Heart rate from 60 to 180 bpm maps roughly 1:1 with very low latency (appears to be under 1 second) and linearly onto motor duty. There is a smooth ramp, a fallback speed if the heart-rate signal drops, and it included a start/stop button. The mapping was a first pass, not final.</li>
+          <li><strong>PWM drive.</strong> The MOSFET runs at 20 kHz, which I confirmed on the oscilloscope. At that frequency the drive is not really audible.</li>
+        </ul>
+
+        <h3 class="subhead">Where it fell short</h3>
+        <p>Overall the system was limited. The small motor and blade did not move meaningful air, so the prototype showed that the control loop works but said nothing about whether the cooling is any good.</p>
+
+        <h3 class="subhead">Tearing down my old fan</h3>
+        <p>While working on this I took apart my old tower fan to see how it is built: the internal components, how the electronics are wired, and which parts matter. The teardown, together with research into tower-fan patents for the housing, set the plan for the next prototype: a tower about 2 ft tall, so the airflow would be big enough to evaluate.</p>
+      </div>
+
+      <div class="figure-row figure-grid zoom-grid figure-single">
+        <figure>
+          <img src="assets/07-prelim-teardown-parts.jpg" alt="The old tower fan taken apart on a carpet: the long housing, the drum-shaped crossflow impeller, and the motor laid out beside it.">
+          <figcaption>My old tower fan, taken apart: the housing, the crossflow impeller, and the motor.</figcaption>
         </figure>
       </div>
     </section>
 
+
     <!-- ===== SECTION 8: USER FEEDBACK ==================================== -->
-    <!-- No formal writeup was found. Fill 4–6 real bullets; do not invent quotes. -->
+    <!-- Replaces the whole <section id="feedback"> block. No photo needed. -->
     <section class="content-section" id="feedback">
       <header class="section-head">
         <div>
           <span class="section-kicker">08</span>
           <h2>User feedback on the prototype</h2>
         </div>
-        <aside class="metric metric-todo">
-          <span class="metric-label">Key metric <span class="tag-todo">TODO</span></span>
-          <p>Suggested: number of testers (class demo on 12/1, bike-trainer trial, overnight trial if it happened) and one design change you would make because of what they said or did.</p>
-        </aside>
       </header>
+
       <div class="section-body">
-        <p>This section still needs a short writeup from real testers. Likely sources are the 12/1 class demo, the bike-trainer trial, the overnight trial if it ran, and any informal testers you are willing to name. Write 4–6 bullets: who tried it, what they said or did, and at least one change you would make.</p>
-        <div class="todo">
-          <span class="todo-tag">TODO</span>
-          Replace this box with bullets. Do not invent quotes. If a tester should stay unnamed on a public page, use a role label (classmate, roommate, training partner) instead of a real name.
-          <ul>
-            <li>[Name or role], [setting, e.g. 12/1 class demo]: [what they said or did].</li>
-            <li>[Bike-trainer trial]: [observation].</li>
-            <li>[Overnight trial, if completed]: wake experience, noise, LED behavior.</li>
-            <li>Change I would make: [one concrete revision].</li>
-          </ul>
-        </div>
+        <p>I did not run a user study on the preliminary prototype, so this feedback comes from one source: myself, acting as a self-evaluator.</p>
       </div>
-      <div class="figure-row">
-        <figure>
-          <img src="assets/08-feedback.placeholder.svg" alt="TODO: photo or notes from a user trial or class demo">
-          <figcaption>TODO: a photo from the demo or a trial, or a clean scan of feedback notes. <span class="path">assets/08-feedback.png</span></figcaption>
-        </figure>
+
+      <div class="figure-row finding-grid">
+        <article class="finding finding-ok">
+          <span class="finding-tag">Validated</span>
+          <h3>Low latency</h3>
+          <p>The system paired well with my HR in what appeared to be a latency under one second, responding smoothly to changes in Heart Rate.</p>
+        </article>
+        <article class="finding finding-open">
+          <span class="finding-tag">Not validated</span>
+          <h3>Airflow and comfort</h3>
+          <p>In my own review, the prototype was not fast enough, did not move meaningful air, and did not possess an enclosure, so there was little to evaluate on comfort or cooling.</p>
+        </article>
+      </div>
+
+
+      <div class="section-body">
+        <h3 class="subhead">What it drove</h3>
+        <ul class="plain-list">
+          <li><strong>A 2 ft tower.</strong> If the prototype does not move meaningful air, almost none of the engineering specs can be validated. This inspired the final prototype to be a 2 foot tall tower fan with a crossflow impeller, so the airflow is large enough to feel and to judge.</li>
+          </ul>
       </div>
     </section>
 
-    <!-- ===== SECTION 9: CONCEPT SELECTION ================================ -->
-    <!-- Outcome is known (11/16 lock-in). The Pugh chart file itself is missing. -->
+
+  <!-- ===== SECTION 9: CONCEPT SELECTION ================================ -->
+    <!-- Rough, after-the-fact Pugh chart scored against basic customer needs
+         (not the pre-pivot HoQ engineering requirements). -->
     <section class="content-section" id="selection">
       <header class="section-head">
         <div>
           <span class="section-kicker">09</span>
           <h2>Concept selection</h2>
         </div>
-        <aside class="metric">
-          <span class="metric-label">Key metric</span>
-          <p>Direction locked 11/16: a 775-class motor, a 3D-printed crossflow impeller, and no oscillation. TODO: add the Pugh datum, the HoQ-derived criteria, and the runner-up scores once the chart is in the figure.</p>
-        </aside>
       </header>
+
       <div class="section-body">
-        <p>Concept selection used a Pugh chart (or a decision matrix) scored against HoQ-derived criteria. The direction that locked on 11/16 was a 775-class motor and a 3D-printed crossflow impeller, with no oscillation. That choice is the works-like architecture carried through the rest of the semester.</p>
-        <div class="todo">
-          <span class="todo-tag">TODO</span>
-          Drop in the chart from the Canvas 10.27 / Pugh submission or from 11/12 photos. In the caption, name the datum concept and the top HoQ criteria used as rows. If you also have a later decision matrix, use that and say so.
-        </div>
+        <p> This is a rough selection done mostly on the backs of the pivotal modified 6-3-5. It compares the five directions from concept generation against nine basic customer needs, rather than the House of Quality engineering requirements, which don't match the new direction as cleanly.</p>
       </div>
-      <div class="figure-row">
-        <figure>
-          <img src="assets/09-pugh.placeholder.svg" alt="TODO: Pugh chart or decision matrix">
-          <figcaption>TODO: Pugh chart or decision matrix. Save as <span class="path">assets/09-pugh.png</span>. Caption the datum, the winning concept, and the criteria.</figcaption>
+
+      <div class="figure-hoq-wrap">
+        <figure class="figure-hoq">
+          <img src="assets/Pugh.png" alt="Pugh chart for SmartFan: nine basic customer needs with weights of 1 to 5 down the left, and six concept columns: a standard tower fan as the datum, the workout-only fan, the sleep-only bedside unit, the combo night/athletic tower (highlighted as selected), the modular front-panel tower, and the athletic-focus tower. Cells are marked + (green), S (grey), or − (rust). Bottom rows show counts of +, S, and −, unweighted and weighted totals, and rank. Weighted totals: combo tower +10, modular tower +6, workout-only fan +5, sleep-only bedside unit +5, athletic-focus tower −3.">
+          <figcaption>Rough Pugh chart: five concept-generation directions scored against nine basic customer needs, with a standard tower fan as the standard. The highlighted column is the combo night/athletic tower, the direction SmartFan was built in.</figcaption>
         </figure>
+      </div>
+
+      <div class="section-body">
+        <p>The combo night/athletic tower won because it is the only direction that gains on both sides of the pivot: It keeps the hands-free, BLE heart-rate airflow control of the original workout fan and adds the sleep and wake routine that the 6-3-5 sessions identified as the stronger use case.</p>
       </div>
     </section>
 
-    <!-- ===== SECTION 10: FINAL PROTOTYPES ================================ -->
-    <!-- Two labeled artifacts are required: works-like and looks-like.
-         Do not use one messy bench shot for both. Optional YouTube embed. -->
+        <!-- ===== SECTION 10: FINAL PROTOTYPES ================================ -->
+    <!-- Replaces the whole <section id="prototypes"> block. -->
     <section class="content-section" id="prototypes">
       <header class="section-head">
         <div>
           <span class="section-kicker">10</span>
           <h2>Final prototypes</h2>
         </div>
-        <aside class="metric metric-todo">
-          <span class="metric-label">Key metric <span class="tag-todo">TODO</span></span>
-          <p>Suggested: one performance number on the works-like unit (anemometer average velocity × outlet area at a stated PWM setting, or dBA at 1 m). If the fan does not run in time, use the bench results you already have and point to Future work.</p>
-        </aside>
       </header>
+
       <div class="section-body">
-        <h3>Works-like</h3>
-        <p>The functional unit is a roughly 1 ft, mostly 3D-printed tower: a 775-class motor, a printed crossflow impeller, split power and control electronics, and a planned heater / light / alarm path. The current control and power stack is built around PWM fan control, a TFT display, a joystick, an encoder, and firmware v2. Photograph housing integration and the UI clearly, and only claim a running demo if you actually filmed it.</p>
-        <h3 class="subhead">Looks-like</h3>
-        <p>A distinct industrial-design model was not found in the source files. Use the cleanest housing photos plus CAD renders or exploded views, clearly labeled as looks-like, and add one sentence on intended finish, proportions, and interface. Do not reuse one messy bench shot for both artifacts.</p>
-      </div>
-      <div class="figure-row figure-grid">
+        <p>The final prototype is the sleep-first SmartFan tower: a mostly 3D-printed crossflow tower about 2 ft tall that is meant to cool you down for sleep,
+           warm the air and brighten a sunrise light to wake you, 
+           and follow your heart rate during indoor training. 
+           It has all the internal features it needs to work and to serve as a beta prototype. 
+           The firmware that ties them together is still in development, 
+           so I present it as a looks-like prototype that is close to works-like.</p>
+
+        <h3 class="subhead">What is inside the tower</h3>
+        <ul class="plain-list">
+          <li><strong>Airflow:</strong> a 3D-printed crossflow impeller in fastened-together stages, driven by a Pololu #4757 gearmotor with an encoder, inside four stacked printed scroll sections with inlet grilles.</li>
+          <li><strong>Power and control boards:</strong> two custom PCBs joined by a 16-pin ribbon cable. The bottom board in the base handles power regulation and switching: 12 V input, a 5 V buck converter, the DRV8874 motor driver, and a MOSFET for the heater. The top board in the top module holds the MCU (ESP32-S3 dev board), the display, user input (a joystick), and the audio amplifier.</li>
+          <li><strong>Heater:</strong> a 12V 100W PTC heater in a printed frame is hung in the outlet duct, with a safety expansion for NTC temperature probes.</li>
+          <li><strong>Light and sound:</strong> a tunable-white COB LED strip for the sunrise wake, and a 2″ speaker on a MAX98357A amplifier for alarm sounds.</li>
+          <li><strong>Interface:</strong> a 3.2″ ILI9341 display and a joystick on top, for modes and settings, removing the need for an app.</li>
+          <li><strong>Power in:</strong> a 12V 15A wall brick through a panel jack, a rocker switch, and a 15 A fuse on the rear of the base.</li>
+        </ul>
+
+
+      <div class="figure-row figure-grid zoom-grid">
         <figure>
-          <img src="assets/10-works-like-01.placeholder.svg" alt="TODO: works-like prototype photo 1">
-          <figcaption>TODO: works-like, three-quarter or front. <span class="path">assets/10-works-like-01.png</span></figcaption>
+          <a class="zoom" href="assets/10-proto-tower-open.jpg">
+            <img src="assets/10-proto-tower-open.jpg" alt="The printed SmartFan tower standing on a bench: four stacked scroll sections with the crossflow impeller visible, mounted on an open base, next to a bench power supply.">
+          </a>
+          <figcaption>The printed tower on the bench, with the open base and a bench supply.</figcaption>
         </figure>
         <figure>
-          <img src="assets/10-works-like-02.placeholder.svg" alt="TODO: works-like prototype photo 2">
-          <figcaption>TODO: works-like, UI or internals (TFT, joystick, encoder, or electronics). <span class="path">assets/10-works-like-02.png</span></figcaption>
-        </figure>
-        <figure>
-          <img src="assets/10-looks-like-01.placeholder.svg" alt="TODO: looks-like model or CAD render 1">
-          <figcaption>TODO: looks-like — clean housing photo or industrial-design render. <span class="path">assets/10-looks-like-01.png</span></figcaption>
-        </figure>
-        <figure>
-          <img src="assets/10-looks-like-02.placeholder.svg" alt="TODO: looks-like model or CAD render 2">
-          <figcaption>TODO: looks-like — a second view (interface, proportions, or intended finish). <span class="path">assets/10-looks-like-02.png</span></figcaption>
+          <a class="zoom" href="assets/10-proto-top-module-2.jpg">
+            <img src="assets/10-proto-top-module-2.jpg" alt="The top module opened up: a round speaker, the back of the 3.2 inch SPI display, a joystick, and the top custom PCB with the ESP32-S3 dev board, joined by a ribbon cable.">
+          </a>
+          <figcaption>The top module: speaker, display (back), joystick, and the top PCB with the ESP32-S3.</figcaption>
         </figure>
       </div>
 
       <div class="section-body">
-        <h3 class="subhead">Optional demo video</h3>
-        <p>If the unit powers up, film a short demo (airflow, UI, and an anemometer reading if you have one) and paste the YouTube ID into the iframe below. If it does not power up in a short window, skip the video, keep the stills, and put next steps in Future work.</p>
-        <!-- To publish a video:
-             1. Upload to YouTube (unlisted is fine).
-             2. Replace VIDEO_ID in the iframe src.
-             3. Delete the .todo box and uncomment the .embed block. -->
-        <div class="todo">
-          <span class="todo-tag">TODO</span>
-          Optional YouTube embed. Uncomment the <code>.embed</code> block in this section of <span class="path">index.html</span> and set <code>src="https://www.youtube.com/embed/VIDEO_ID"</code>.
-        </div>
-        <!--
-        <div class="embed">
-          <iframe
-            src="https://www.youtube.com/embed/VIDEO_ID"
-            title="Artemis works-like demo"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowfullscreen></iframe>
-        </div>
-        -->
+        <h3 class="subhead">Custom PCBs</h3>
+        <p>The electronics are split between a bottom power board and a top control board, which keeps the high-current heater and motor paths at the base and the user interface at the top. The renders below are the KiCad board designs.</p>
+      </div>
+
+      <div class="figure-row figure-grid zoom-grid">
+        <figure>
+          <a class="zoom" href="assets/10-pcb-bottom-3d.png">
+            <img src="assets/10-pcb-bottom-3d.png" alt="KiCad 3D render of the bottom power PCB: 12 V input terminals, bulk capacitor, heater terminals, motor driver chip, ribbon connector, and the 5 V buck converter.">
+          </a>
+          <figcaption>Bottom PCB, 3D render: power regulation and switching for the motor and heater.</figcaption>
+        </figure>
+        <figure>
+          <a class="zoom" href="assets/10-pcb-top-3d.png">
+            <img src="assets/10-pcb-top-3d.png" alt="KiCad 3D render of the top control PCB: socket for the ESP32-S3 dev board, ribbon connector, LED drive, and connectors for the display, audio, and sensors.">
+          </a>
+          <figcaption>Top PCB, 3D render: the ESP32-S3 socket, UI, and sensor connectors.</figcaption>
+        </figure>
+      </div>
+
+      <div class="section-body">
+        <h3 class="subhead">CAD</h3>
+        <p>I experimented with AI-assisted CAD that exported editable STL/STEP files. Every part needed some adjustment, but it gave me a good skeleton for the tower: a base, a motor bay, four scroll sections, a heater frame, and a top module with the display and joystick.</p>
+      </div>
+
+      <div class="figure-row figure-grid zoom-grid">
+        <figure>
+          <a class="zoom" href="assets/10-cad-exploded.png">
+            <img src="assets/10-cad-exploded.png" alt="Exploded isometric CAD render of the tower: base and motor bay at the bottom, four scroll sections with inlet grilles pulled to the side, the heater frame pulled forward, and the top module and lid at the top.">
+          </a>
+          <figcaption>Exploded CAD view: base, motor bay, four scroll sections, heater frame, and top module.</figcaption>
+        </figure>
+        <figure>
+          <a class="zoom" href="assets/10-cad-cross-sections.png">
+            <img src="assets/10-cad-cross-sections.png" alt="Two horizontal cross-section drawings of the scroll housing, showing the scroll curve around the impeller, the outlet, the inlet grille, and the PTC heater in the outlet duct of section 1.">
+          </a>
+          <figcaption>Scroll cross-sections: the scroll curve and outlet, and the PTC heater in the section 1 outlet duct. </figcaption>
+        </figure>
       </div>
     </section>
 
-    <!-- ===== SECTION 11: BETA PROTOTYPE PLANS (CAD) ====================== -->
-    <!-- This is a plan for the next unit, not a finished beta. 3–6 views. -->
+
+        <!-- ===== SECTION 11: BETA PROTOTYPE ================================== -->
+    <!-- Replaces the whole <section id="beta"> block. Holds KiCad schematics
+         and demo clips. -->
     <section class="content-section" id="beta">
       <header class="section-head">
         <div>
           <span class="section-kicker">11</span>
-          <h2>Plans for a beta prototype</h2>
+          <h2>Beta prototype</h2>
         </div>
-        <aside class="metric metric-todo">
-          <span class="metric-label">Key metric <span class="tag-todo">TODO</span></span>
-          <p>Suggested: 3–6 CAD or schematic views (assembly, exploded or section, boards) plus a half-page on what changes from the semester artifact.</p>
-        </aside>
       </header>
+
       <div class="section-body">
-        <p>This section is the plan for the next unit, not a claim that a beta already exists. The intended architecture is split JLCPCB boards (a bottom power board with the heater safety chain; a top control board with a socketed ESP32-S3), a finished housing with segment joins and heat-set inserts, a heater bracket with no plastic contact (aluminum or ceramic standoffs; PETG or ASA near the heater), ballast / tip-over in the base, and motor isolation for noise. The current perfboard can stay documented as the semester artifact if the PCBs slip to beta work.</p>
-        <p>Export screenshots from SolidWorks and KiCad — assembly, an exploded or section view, and both board layouts — even if the files only live on a local disk. A short caption should say what each view is deciding for the next unit.</p>
+        <p>For SmartFan, the beta is not a new machine. It is the final prototype with the firmware finished and tested, so the Smart Sleep and Workout modes run on the hardware that is already in the tower. 
+          This section shows the design of the custom electronics in KiCad and testingf thus far.</p>
+
+        <h3 class="subhead">KiCad schematics</h3>
+        <p>The two boards split the electronics by job:</p>
+        <ul class="plain-list">
+          <li><strong>Bottom board (power):</strong> 12 V input with a 1000 µF bulk capacitor, a 5V 3A buck converter, the DRV8876 motor driver, and a MOSFET for the 12V 100W PTC heater.</li>
+          <li><strong>Top board (control and UI):</strong> a ESP32-S3 dev board for BLE heart rate and a potential Wi-Fi expansion, the 3.2″ display, the joystick input, the MAX98357A audio amplifier. A 16-pin ribbon carries power and signals between the boards.</li>
+        </ul>
       </div>
-      <div class="figure-row figure-grid three">
+
+            <div class="figure-row figure-grid zoom-grid">
         <figure>
-          <img src="assets/11-cad-assembly.placeholder.svg" alt="TODO: CAD assembly view">
-          <figcaption>TODO: assembly. <span class="path">assets/11-cad-assembly.png</span></figcaption>
+          <a class="zoom" href="assets/BottomBoardSchematic.png">
+            <img src="assets/BottomBoardSchematic.png">
+          </a>
+          <figcaption>Bottom board schematic</figcaption>
         </figure>
         <figure>
-          <img src="assets/11-cad-exploded.placeholder.svg" alt="TODO: exploded or section view">
-          <figcaption>TODO: exploded or section view. <span class="path">assets/11-cad-exploded.png</span></figcaption>
+          <a class="zoom" href="assets/BottomBoardLayout.png">
+            <img src="assets/BottomBoardLayout.png">
+          </a>
+          <figcaption>Bottom board layout</figcaption>
         </figure>
         <figure>
-          <img src="assets/11-cad-boards.placeholder.svg" alt="TODO: board schematics or layouts">
-          <figcaption>TODO: power and control board schematic or layout. <span class="path">assets/11-cad-boards.png</span></figcaption>
+          <a class="zoom" href="assets/TopBoardSchematic.png">
+            <img src="assets/TopBoardSchematic.png">
+          </a>
+          <figcaption>Top board schematic</figcaption>
         </figure>
+        <figure>
+          <a class="zoom" href="assets/TopBoardLayout.png">
+            <img src="assets/TopBoardLayout.png">
+          </a>
+          <figcaption>Top board schematic</figcaption>
+        </figure>
+      </div>
+
+      <div class="section-body">
+        <h3 class="subhead">Clips</h3>
+        <p>Short clips show the build in motion. Only clips I actually recorded are included here.</p>
+      </div>
+
+      <div class="figure-row figure-grid clip-grid clip-single">
+        <figure>
+          <video class="clip" controls preload="metadata" playsinline poster="assets/11-impeller-runout-poster.jpg" aria-label="Short clip of the printed tower standing on the bench, with the impeller visible through the scroll sections">
+            <source src="assets/11-impeller-runout.mp4" type="video/mp4">
+          </video>
+          <figcaption>The printed tower on the bench, impeller spinning.</figcaption>
+        </figure>
+      </div>
+
+      <div class="section-body">
+        <h3 class="subhead">Where the beta stands</h3>
+        <div class="status-grid">
+          <div class="status-col status-done">
+            <h4>In place</h4>
+            <ul class="plain-list">
+              <li>Tower, impeller, motor, and heater hardware designed and assembled</li>
+              <li>Custom bottom and top PCBs assmebled and inserted</li>
+              <li>Power system and motor tested in isolation</li>
+              <li>Heart-rate-to-fan-speed control shown on the preliminary prototype</li>
+            </ul>
+          </div>
+          <div class="status-col status-open">
+            <h4>Still in development</h4>
+            <ul class="plain-list">
+              <li>Firmware written and tested as a whole on the tower</li>
+              <li>Heater temperature sensing: Add temperature probes as another safety feature</li>
+              <li>Testing of the Fan in Sleep mode over real nights once safety is confirmed</li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- ===== SECTION 12: FUTURE WORK ===================================== -->
-    <!-- Pre-filled punch list from the draft. Update after firmware bring-up. -->
+
+        <!-- ===== SECTION 12: FUTURE WORK ===================================== -->
+    <!-- Replaces the whole <section id="future"> block. -->
     <section class="content-section" id="future">
       <header class="section-head">
         <div>
           <span class="section-kicker">12</span>
           <h2>Future work</h2>
         </div>
-        <aside class="metric metric-todo">
-          <span class="metric-label">Key metric <span class="tag-todo">TODO</span></span>
-          <p>Suggested: a short punch list with owners and a date, plus the first performance test you will actually run (anemometer grid, dBA at 1 m, or an HR-versus-fan-speed trainer session).</p>
-        </aside>
       </header>
+
       <div class="section-body">
-        <p>This semester produced a works-like, roughly 1 ft, mostly 3D-printed tower (775-class motor, printed crossflow impeller, split power/control electronics, and a planned heater / light / alarm path). The next revision should close the functions that are still open, then test them the way the original needs require. These leftovers are distinct from the beta-plan section, which shows CAD and the next unit’s intended architecture.</p>
+        <p>The hardware for SmartFan exists. What is left is to make it run as one system, to check it against what people actually need, and to fix the parts that 3D printing limited.</p>
 
-        <h3 class="subhead">Finish and lock the current prototype</h3>
+        <h3 class="subhead">Test the firmware on the prototype</h3>
         <ul class="plain-list">
-          <li>Complete firmware bring-up and a module-by-module check (pins first): joystick, TFT, motor + encoder, heater, LEDs, speaker, then a reliable demo / mode state machine (off, workout, sleep, wake, as planned).</li>
-          <li>Finish LED wiring and the sunrise / status lighting path, plus the DFPlayer alarm if it is still in scope.</li>
-          <li>Run the overnight sleep trial (first overnight plans called for the heater off) and write down wake experience, noise, and LED behavior.</li>
-          <li>Confirm the heater safety chain in hardware and firmware: heater only while the fan is spinning (tach or current sense), duty cap, outlet NTC thermistor, 72 °C thermal fuse and tip-over switch in series, and a failsafe if the thermistor is missing or open. Confirm whether a firmware watchdog is implemented or still planned.</li>
+          <li>Bring the firmware up on the hybrid of the final prototype and the beta design, module by module: the display, joystick, motor and encoder, lights, speaker, and heater.</li>
+          <li>Run the Smart Sleep and Workout modes end to end, including the sunrise light, the warm wake, and the alarm.</li>
         </ul>
 
-        <h3 class="subhead">Measure what the redesign claims to do</h3>
+        <h3 class="subhead">Go back to the customers, especially for sleep</h3>
         <ul class="plain-list">
-          <li>Performance testing that was planned but not written up: anemometer grid at each speed (average velocity × outlet area), phone dB at 1 m, the same measurements on a cheap commercial tower fan, yarn-tuft or smoke flow video, and heater outlet-temperature rise.</li>
-          <li>A bike-trainer or treadmill session with heart-rate-versus-fan-speed data, so the automatic-cooling claim can be shown rather than only described.</li>
+          <li>Rerun the base survey questions with the sleep use case in mind, to see which firmware behaviors and specs meet people's needs. The original survey was specific to indoor training.</li>
+          <li>Do real user testing on the working unit, especially for sleep: overnight trials of the bedtime cooling and the wake routine, with notes on comfort, noise, and light.</li>
         </ul>
 
-        <h3 class="subhead">Move from works-like toward a beta unit</h3>
+        <h3 class="subhead">Remake parts without a 3D printer</h3>
         <ul class="plain-list">
-          <li>A cleaner looks-like / industrial-design finish (the current housing can stand in only if it is photographed and labeled honestly).</li>
-          <li>Swap the perfboard power/control stages for the JLCPCB split boards, or formally lock the perfboard as the semester artifact and treat the PCBs as beta work.</li>
-          <li>Housing and CAD refinements already on the parts list: segment joins and heat-set inserts, heater bracket with no plastic contact, ballast / tip-over in the base, and motor isolation for noise.</li>
-          <li>Optional later: a custom app (the MVP plan was nRF Connect or a Blynk-style app) and full-size or beta CAD.</li>
+          <li>The impeller is printed in stages that have to be fastened together, and that is not ideal for it to spin evenly. I would remake the impeller, with a process other than 3D printing.</li>
         </ul>
-        <div class="todo">
-          <span class="todo-tag">TODO</span>
-          Update this punch list after tonight’s firmware session: overnight-trial results if they happened, watchdog / NTC-open failsafe status, and any other beta scope you want named. If the fan does not run for the slideshow, put the exact next hardware steps here.
-        </div>
+
+        <h3 class="subhead">Heater safety</h3>
+        <ul class="plain-list">
+          <li>Validate the heater safety chain before any unattended or overnight use with thermal probes and maybe a hard wired thermal cutoff.</li>
+        </ul>
       </div>
     </section>
+
 
   </main>
 
@@ -603,8 +1071,29 @@
   <footer class="site-footer">
     <div class="wrap">
       <p>Jason &nbsp;·&nbsp; ME 392M Product Design &nbsp;·&nbsp; The University of Texas at Austin &nbsp;·&nbsp; Fall 2026</p>
-      <p>Public course portfolio. The Canvas submission is a URL to this page.</p>
+      <p>Public course portfolio.</p>
     </div>
   </footer>
+  <dialog id="lightbox" aria-label="Enlarged image"><img alt=""></dialog>
+<script>
+  const lb = document.getElementById('lightbox');
+  const lbImg = lb.querySelector('img');
+
+  document.querySelectorAll('a.zoom').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault();
+    lbImg.src = a.href;
+    lbImg.alt = a.querySelector('img').alt;
+    lb.showModal();
+  }));
+
+  // Any click (image or dark area) closes it
+  lb.addEventListener('click', e => { e.stopPropagation(); lb.close(); });
+
+  // Esc fallback (showModal already does this in most browsers)
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && lb.open) lb.close(); });
+
+  // Clear the image on close so the next one doesn't flash the old one
+  lb.addEventListener('close', () => { lbImg.src = ''; });
+</script>
 </body>
 </html>

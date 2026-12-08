@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="640" viewBox="0 0 1800 640">
+<rect width="1800" height="640" fill="#fffcf6"/>
+<text x="60" y="70" font-family="'Newsreader',Georgia,serif" font-size="42" font-weight="600" fill="#1b1814" text-anchor="start">Works-like prototype: signal path</text>
+<text x="60" y="108" font-family="'Source Sans 3','Segoe UI',sans-serif" font-size="24" font-weight="400" fill="#5f584e" text-anchor="start">Heart rate in over BLE, fan speed out through one MOSFET</text>
+<rect x="60" y="170" width="300" height="210" rx="12" fill="#fffcf6" stroke="#163a43" stroke-width="4"/>
+<text x="210.0" y="216" font-family="'Newsreader',Georgia,serif" font-size="30" font-weight="600" fill="#163a43" text-anchor="middle">Garmin watch</text>
+<text x="210.0" y="256" font-family="'Source Sans 3','Segoe UI',sans-serif" font-size="22" font-weight="400" fill="#5f584e" text-anchor="middle">Forerunner 265</text>
+<text x="210.0" y="286" font-family="'Source Sans 3','Segoe UI',sans-serif" font-size="22" font-weight="400" fill="#5f584e" text-anchor="middle">broadcasts heart rate</text>
+<text x="210.0" y="316" font-family="'Source Sans 3','Segoe UI',sans-serif" font-size="22" font-weight="400" fill="#5f584e" text-anchor="middle">over BLE (0x180D)</text>
+<rect x="470" y="170" width="330" height="210" rx="12" fill="#fffcf6" stroke="#163a43" stroke-width="4"/>
+<text x="635.0" y="216" font-family="'Newsreader',Georgia,serif" font-size="30" font-weight="600" fill="#163a43" text-anchor="middle">ESP32-S3 dev board</text>
+<text x="635.0" y="256" font-family="'Source Sans 3','Segoe UI',sans-serif" font-size="22" font-weight="400" fill="#5f584e" text-anchor="middle">BLE client (NimBLE)</text>
+<text x="635.0" y="286" font-family="'Source Sans 3','Segoe UI',sans-serif" font-size="22" font-weight="400" fill="#5f584e" text-anchor="middle">60–180 bpm → duty</text>
+<text x="635.0" y="316" font-family="'Source Sans 3','Segoe UI',sans-serif" font-size="22" font-weight="400" fill="#5f584e" text-anchor="middle">smooth ramp</text>
+<text x="635.0" y="346" font-family="'Source Sans 3','Segoe UI',sans-serif" font-size="22" font-weight="400" fill="#5f584e" text-anchor="middle">fallback if HR goes stale</text>
+<rect x="930" y="170" width="280" height="210" rx="12" fill="#fffcf6" stroke="#163a43" stroke-width="4"/>
+<text x="1070.0" y="216" font-family="'Newsreader',Georgia,serif" font-size="30" font-weight="600" fill="#163a43" text-anchor="middle">IRLZ44N MOSFET</text>
+<text x="1070.0" y="256" font-family="'Source Sans 3','Segoe UI',sans-serif" font-size="22" font-weight="400" fill="#5f584e" text-anchor="middle">Low-side switch</text>
+<text x="1070.0" y="286" font-family="'Source Sans 3','Segoe UI',sans-serif" font-size="22" font-weight="400" fill="#5f584e" text-anchor="middle">flyback diode</text>
+<text x="1070.0" y="316" font-family="'Source Sans 3','Segoe UI',sans-serif" font-size="22" font-weight="400" fill="#5f584e" text-anchor="middle">across the motor</text>
+<rect x="1330" y="170" width="400" height="210" rx="12" fill="#f4ebe3" stroke="#8c3d1e" stroke-width="4"/>
+<text x="1530.0" y="216" font-family="'Newsreader',Georgia,serif" font-size="30" font-weight="600" fill="#8c3d1e" text-anchor="middle">5 V brushed DC motor</text>
+<text x="1530.0" y="256" font-family="'Source Sans 3','Segoe UI',sans-serif" font-size="22" font-weight="400" fill="#5f584e" text-anchor="middle">+ small fan blade</text>
+<text x="1530.0" y="286" font-family="'Source Sans 3','Segoe UI',sans-serif" font-size="22" font-weight="400" fill="#5f584e" text-anchor="middle">(stand-in for the</text>
+<text x="1530.0" y="316" font-family="'Source Sans 3','Segoe UI',sans-serif" font-size="22" font-weight="400" fill="#5f584e" text-anchor="middle">final, larger motor)</text>
+<line x1="360" y1="275.0" x2="456" y2="275.0" stroke="#163a43" stroke-width="5"/><polygon points="470,275.0 448,264.0 448,286.0" fill="#163a43"/>
+<text x="415.0" y="257.0" font-family="'Source Sans 3','Segoe UI',sans-serif" font-size="21" font-weight="600" fill="#163a43" text-anchor="middle">BLE HR</text>
+<line x1="800" y1="275.0" x2="916" y2="275.0" stroke="#163a43" stroke-width="5"/><polygon points="930,275.0 908,264.0 908,286.0" fill="#163a43"/>
+<text x="865.0" y="231.0" font-family="'Source Sans 3','Segoe UI',sans-serif" font-size="21" font-weight="600" fill="#163a43" text-anchor="middle">20 kHz PWM</text>
+<text x="865.0" y="257.0" font-family="'Source Sans 3','Segoe UI',sans-serif" font-size="21" font-weight="600" fill="#163a43" text-anchor="middle">8-bit</text>
+<line x1="1210" y1="275.0" x2="1316" y2="275.0" stroke="#163a43" stroke-width="5"/><polygon points="1330,275.0 1308,264.0 1308,286.0" fill="#163a43"/>
+<text x="1270.0" y="231.0" font-family="'Source Sans 3','Segoe UI',sans-serif" font-size="21" font-weight="600" fill="#163a43" text-anchor="middle">motor</text>
+<text x="1270.0" y="257.0" font-family="'Source Sans 3','Segoe UI',sans-serif" font-size="21" font-weight="600" fill="#163a43" text-anchor="middle">current</text>
+<rect x="470" y="470" width="1260" height="100" rx="12" fill="#fffcf6" stroke="#d6cec2" stroke-width="4"/>
+<text x="1100" y="515" font-family="'Newsreader',Georgia,serif" font-size="30" font-weight="600" fill="#1b1814" text-anchor="middle">5 V supply</text>
+<text x="1100" y="550" font-family="'Source Sans 3','Segoe UI',sans-serif" font-size="22" font-weight="400" fill="#5f584e" text-anchor="middle">2S LiPo through a 5 V 3 A buck, or a bench supply during development</text>
+<line x1="635" y1="470" x2="635" y2="390" stroke="#5f584e" stroke-width="4" stroke-dasharray="10 8"/><polygon points="635,380 625,402 645,402" fill="#5f584e"/>
+<line x1="1530" y1="470" x2="1530" y2="390" stroke="#5f584e" stroke-width="4" stroke-dasharray="10 8"/><polygon points="1530,380 1520,402 1540,402" fill="#5f584e"/>
+<text x="660" y="440" font-family="'Source Sans 3','Segoe UI',sans-serif" font-size="22" font-weight="600" fill="#5f584e" text-anchor="start">5 V</text>
+<text x="1555" y="440" font-family="'Source Sans 3','Segoe UI',sans-serif" font-size="22" font-weight="600" fill="#5f584e" text-anchor="start">5 V</text>
+</svg>
